@@ -1,4 +1,4 @@
 generated_at,forecast_time,horizon_hours,model,current_aqi,predicted_aqi,aqi_category,alert
-2026-11-28 23:00:00,2026-11-29 23:00:00,24,random_forest,84,97.73,Moderate,No hazardous AQI alert
-2026-11-28 23:00:00,2026-11-30 23:00:00,48,random_forest,84,85.28,Moderate,No hazardous AQI alert
-2026-11-28 23:00:00,2026-12-01 23:00:00,72,random_forest,84,103.84,Unhealthy for Sensitive Groups,No hazardous AQI alert
+2026-11-29 23:00:00,2026-11-30 23:00:00,24,random_forest,82,85.31,Moderate,No hazardous AQI alert
+2026-11-29 23:00:00,2026-12-01 23:00:00,48,random_forest,82,96.53,Moderate,No hazardous AQI alert
+2026-11-29 23:00:00,2026-12-02 23:00:00,72,random_forest,82,103.54,Unhealthy for Sensitive Groups,No hazardous AQI alert
