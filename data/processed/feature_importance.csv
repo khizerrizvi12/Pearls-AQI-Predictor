@@ -1,550 +1,550 @@
 target,model,feature,display_feature,importance,method,rank
-target_aqi_24h,random_forest,pm2_5_rolling_mean_12h,PM2.5 rolling mean 12h,7.039986252493013,mean_abs_shap,1
-target_aqi_24h,random_forest,pm2_5_rolling_mean_24h,PM2.5 rolling mean 24h,3.913400333277122,mean_abs_shap,2
-target_aqi_24h,random_forest,temperature_2m_rolling_mean_24h,Temperature rolling mean 24h,3.5830077125888486,mean_abs_shap,3
-target_aqi_24h,random_forest,day_of_month,Day of month,3.1953505691134367,mean_abs_shap,4
-target_aqi_24h,random_forest,pm2_5,PM2.5,2.7368977913223738,mean_abs_shap,5
-target_aqi_24h,random_forest,pm2_5_rolling_mean_48h,PM2.5 rolling mean 48h,2.69693421916675,mean_abs_shap,6
-target_aqi_24h,random_forest,us_aqi_rolling_std_48h,US AQI rolling std 48h,2.6411701425894942,mean_abs_shap,7
-target_aqi_24h,random_forest,us_aqi,US AQI,0.8733368628381762,mean_abs_shap,8
-target_aqi_24h,random_forest,us_aqi_lag_48h,US AQI lag 48h,0.707991250727817,mean_abs_shap,9
-target_aqi_24h,random_forest,pm10,PM10,0.4933271736829831,mean_abs_shap,10
-target_aqi_24h,random_forest,temperature_2m_rolling_std_72h,Temperature rolling std 72h,0.43794927677663426,mean_abs_shap,11
-target_aqi_24h,random_forest,wind_speed_10m_rolling_mean_72h,Wind speed rolling mean 72h,0.43120857613022096,mean_abs_shap,12
-target_aqi_24h,random_forest,pm2_5_rolling_std_72h,PM2.5 rolling std 72h,0.4216101688411907,mean_abs_shap,13
-target_aqi_24h,random_forest,wind_speed_10m_rolling_std_72h,Wind speed rolling std 72h,0.3814059842055775,mean_abs_shap,14
-target_aqi_24h,random_forest,us_aqi_rolling_std_72h,US AQI rolling std 72h,0.38014153390081956,mean_abs_shap,15
-target_aqi_24h,random_forest,pm2_5_rolling_std_48h,PM2.5 rolling std 48h,0.3757829540716765,mean_abs_shap,16
-target_aqi_24h,random_forest,temperature_2m_rolling_std_48h,Temperature rolling std 48h,0.34991871486543985,mean_abs_shap,17
-target_aqi_24h,random_forest,day_of_week,Day of week,0.3340316081423429,mean_abs_shap,18
-target_aqi_24h,random_forest,wind_speed_10m_rolling_std_48h,Wind speed rolling std 48h,0.2998115543119383,mean_abs_shap,19
-target_aqi_24h,random_forest,us_aqi_rolling_mean_24h,US AQI rolling mean 24h,0.29461931335714037,mean_abs_shap,20
-target_aqi_24h,random_forest,temperature_2m_rolling_mean_48h,Temperature rolling mean 48h,0.2690286336778081,mean_abs_shap,21
-target_aqi_24h,random_forest,sulphur_dioxide,SO2,0.26141522720243177,mean_abs_shap,22
-target_aqi_24h,random_forest,pm10_rolling_mean_72h,PM10 rolling mean 72h,0.2544668885320397,mean_abs_shap,23
-target_aqi_24h,random_forest,us_aqi_rolling_mean_72h,US AQI rolling mean 72h,0.25075633529970726,mean_abs_shap,24
-target_aqi_24h,random_forest,pm10_rolling_std_72h,PM10 rolling std 72h,0.23471327879375906,mean_abs_shap,25
-target_aqi_24h,random_forest,temperature_2m_rolling_mean_72h,Temperature rolling mean 72h,0.2271540155160801,mean_abs_shap,26
-target_aqi_24h,random_forest,relative_humidity_2m_lag_3h,Humidity lag 3h,0.21677971115984984,mean_abs_shap,27
-target_aqi_24h,random_forest,us_aqi_lag_72h,US AQI lag 72h,0.21405254343237712,mean_abs_shap,28
-target_aqi_24h,random_forest,temperature_2m_rolling_std_24h,Temperature rolling std 24h,0.20177172758183248,mean_abs_shap,29
-target_aqi_24h,random_forest,pressure_msl_lag_3h,Pressure lag 3h,0.17326885376284043,mean_abs_shap,30
-target_aqi_24h,random_forest,sulphur_dioxide_lag_1h,SO2 lag 1h,0.1615659805772862,mean_abs_shap,31
-target_aqi_24h,random_forest,relative_humidity_2m_lag_1h,Humidity lag 1h,0.14947071820674088,mean_abs_shap,32
-target_aqi_24h,random_forest,pm10_rolling_std_24h,PM10 rolling std 24h,0.145289492951882,mean_abs_shap,33
-target_aqi_24h,random_forest,relative_humidity_2m_lag_6h,Humidity lag 6h,0.13233524674073657,mean_abs_shap,34
-target_aqi_24h,random_forest,pm10_lag_1h,PM10 lag 1h,0.132022125957213,mean_abs_shap,35
-target_aqi_24h,random_forest,temperature_2m_lag_12h,Temperature lag 12h,0.1317278638214563,mean_abs_shap,36
-target_aqi_24h,random_forest,ozone_lag_12h,ozone lag 12h,0.11053376103773573,mean_abs_shap,37
-target_aqi_24h,random_forest,relative_humidity_2m,Humidity,0.10722767662382876,mean_abs_shap,38
-target_aqi_24h,random_forest,ozone_lag_6h,ozone lag 6h,0.10117011438078662,mean_abs_shap,39
-target_aqi_24h,random_forest,wind_direction_10m_lag_12h,Wind direction lag 12h,0.09484940468797635,mean_abs_shap,40
-target_aqi_24h,random_forest,pm2_5_rolling_std_12h,PM2.5 rolling std 12h,0.09186062287504873,mean_abs_shap,41
-target_aqi_24h,random_forest,sulphur_dioxide_lag_6h,SO2 lag 6h,0.08986492453912252,mean_abs_shap,42
-target_aqi_24h,random_forest,pm2_5_lag_1h,PM2.5 lag 1h,0.08839736724836453,mean_abs_shap,43
-target_aqi_24h,random_forest,pm10_rolling_std_48h,PM10 rolling std 48h,0.08744145384573908,mean_abs_shap,44
-target_aqi_24h,random_forest,wind_speed_10m_rolling_std_12h,Wind speed rolling std 12h,0.08729642302360907,mean_abs_shap,45
-target_aqi_24h,random_forest,month,month,0.08555523396950503,mean_abs_shap,46
-target_aqi_24h,random_forest,wind_speed_10m_rolling_mean_24h,Wind speed rolling mean 24h,0.0834582815242533,mean_abs_shap,47
-target_aqi_24h,random_forest,pm2_5_rolling_std_24h,PM2.5 rolling std 24h,0.0803619810745031,mean_abs_shap,48
-target_aqi_24h,random_forest,us_aqi_rolling_mean_48h,US AQI rolling mean 48h,0.07251433845409963,mean_abs_shap,49
-target_aqi_24h,random_forest,relative_humidity_2m_lag_24h,Humidity lag 24h,0.0702310410822437,mean_abs_shap,50
-target_aqi_24h,random_forest,pm10_rolling_mean_48h,PM10 rolling mean 48h,0.06892281807007057,mean_abs_shap,51
-target_aqi_24h,random_forest,sulphur_dioxide_lag_3h,SO2 lag 3h,0.06478301499009317,mean_abs_shap,52
-target_aqi_24h,random_forest,us_aqi_rolling_std_24h,US AQI rolling std 24h,0.06391312756371052,mean_abs_shap,53
-target_aqi_24h,random_forest,pressure_msl_lag_1h,Pressure lag 1h,0.06259926349506689,mean_abs_shap,54
-target_aqi_24h,random_forest,us_aqi_lag_24h,US AQI lag 24h,0.06197332622839837,mean_abs_shap,55
-target_aqi_24h,random_forest,cloud_cover_lag_24h,Cloud cover lag 24h,0.059562015786661024,mean_abs_shap,56
-target_aqi_24h,random_forest,pm10_lag_72h,PM10 lag 72h,0.05955194414290333,mean_abs_shap,57
-target_aqi_24h,random_forest,pm10_lag_48h,PM10 lag 48h,0.058307129157416454,mean_abs_shap,58
-target_aqi_24h,random_forest,temperature_2m_lag_6h,Temperature lag 6h,0.058225927348559955,mean_abs_shap,59
-target_aqi_24h,random_forest,us_aqi_rolling_mean_12h,US AQI rolling mean 12h,0.0580768490266676,mean_abs_shap,60
-target_aqi_24h,random_forest,wind_speed_10m_rolling_mean_3h,Wind speed rolling mean 3h,0.055853145758404964,mean_abs_shap,61
-target_aqi_24h,random_forest,pm2_5_rolling_mean_72h,PM2.5 rolling mean 72h,0.05333228845655975,mean_abs_shap,62
-target_aqi_24h,random_forest,aqi_change_24h,AQI change 24h,0.05221354481255109,mean_abs_shap,63
-target_aqi_24h,random_forest,pm10_rolling_std_12h,PM10 rolling std 12h,0.050776546395379735,mean_abs_shap,64
-target_aqi_24h,random_forest,wind_speed_10m_rolling_mean_6h,Wind speed rolling mean 6h,0.04997528416558157,mean_abs_shap,65
-target_aqi_24h,random_forest,us_aqi_rolling_mean_6h,US AQI rolling mean 6h,0.048529039087087,mean_abs_shap,66
-target_aqi_24h,random_forest,pressure_msl,Pressure,0.046122464466041464,mean_abs_shap,67
-target_aqi_24h,random_forest,us_aqi_rolling_mean_3h,US AQI rolling mean 3h,0.045912750531504315,mean_abs_shap,68
-target_aqi_24h,random_forest,wind_speed_10m_rolling_std_24h,Wind speed rolling std 24h,0.043883272062830624,mean_abs_shap,69
-target_aqi_24h,random_forest,cloud_cover_lag_3h,Cloud cover lag 3h,0.0403103373606123,mean_abs_shap,70
-target_aqi_24h,random_forest,pressure_msl_lag_6h,Pressure lag 6h,0.03999321883859555,mean_abs_shap,71
-target_aqi_24h,random_forest,pm10_rolling_mean_24h,PM10 rolling mean 24h,0.039193840142627966,mean_abs_shap,72
-target_aqi_24h,random_forest,wind_speed_10m,Wind speed,0.039165155244017924,mean_abs_shap,73
-target_aqi_24h,random_forest,pm10_rolling_mean_12h,PM10 rolling mean 12h,0.038890226523824296,mean_abs_shap,74
-target_aqi_24h,random_forest,pm10_lag_24h,PM10 lag 24h,0.038585132512689704,mean_abs_shap,75
-target_aqi_24h,random_forest,pm2_5_lag_48h,PM2.5 lag 48h,0.037789235933052036,mean_abs_shap,76
-target_aqi_24h,random_forest,pressure_msl_lag_72h,Pressure lag 72h,0.03766669159208214,mean_abs_shap,77
-target_aqi_24h,random_forest,us_aqi_lag_12h,US AQI lag 12h,0.036892839253294576,mean_abs_shap,78
-target_aqi_24h,random_forest,wind_speed_10m_rolling_mean_48h,Wind speed rolling mean 48h,0.036418546640028415,mean_abs_shap,79
-target_aqi_24h,random_forest,wind_direction_10m_lag_6h,Wind direction lag 6h,0.03562253643500245,mean_abs_shap,80
-target_aqi_24h,random_forest,us_aqi_lag_1h,US AQI lag 1h,0.032998160878320006,mean_abs_shap,81
-target_aqi_24h,random_forest,wind_speed_10m_rolling_mean_12h,Wind speed rolling mean 12h,0.03296083491655342,mean_abs_shap,82
-target_aqi_24h,random_forest,pm2_5_lag_24h,PM2.5 lag 24h,0.03285406697112359,mean_abs_shap,83
-target_aqi_24h,random_forest,relative_humidity_2m_lag_12h,Humidity lag 12h,0.03245326249378491,mean_abs_shap,84
-target_aqi_24h,random_forest,us_aqi_lag_6h,US AQI lag 6h,0.03106901000688046,mean_abs_shap,85
-target_aqi_24h,random_forest,wind_direction_10m_lag_1h,Wind direction lag 1h,0.030278665520653416,mean_abs_shap,86
-target_aqi_24h,random_forest,wind_speed_10m_rolling_std_6h,Wind speed rolling std 6h,0.028893743800111504,mean_abs_shap,87
-target_aqi_24h,random_forest,aqi_change_1h,AQI change 1h,0.0286285690237202,mean_abs_shap,88
-target_aqi_24h,random_forest,us_aqi_rolling_std_12h,US AQI rolling std 12h,0.027265759491200824,mean_abs_shap,89
-target_aqi_24h,random_forest,cloud_cover_lag_12h,Cloud cover lag 12h,0.027124097352152703,mean_abs_shap,90
-target_aqi_24h,random_forest,temperature_2m_lag_24h,Temperature lag 24h,0.026455368027353057,mean_abs_shap,91
-target_aqi_24h,random_forest,us_aqi_lag_3h,US AQI lag 3h,0.0250729040959702,mean_abs_shap,92
-target_aqi_24h,random_forest,pressure_msl_lag_24h,Pressure lag 24h,0.023932484406006822,mean_abs_shap,93
-target_aqi_24h,random_forest,pm2_5_rolling_mean_3h,PM2.5 rolling mean 3h,0.023611180153954536,mean_abs_shap,94
-target_aqi_24h,random_forest,nitrogen_dioxide_lag_6h,NO2 lag 6h,0.023111037900173787,mean_abs_shap,95
-target_aqi_24h,random_forest,us_aqi_rolling_std_6h,US AQI rolling std 6h,0.022658823422003378,mean_abs_shap,96
-target_aqi_24h,random_forest,sulphur_dioxide_lag_48h,SO2 lag 48h,0.02141579736752447,mean_abs_shap,97
-target_aqi_24h,random_forest,wind_direction_10m_lag_3h,Wind direction lag 3h,0.02065757934443404,mean_abs_shap,98
-target_aqi_24h,random_forest,temperature_2m_rolling_mean_6h,Temperature rolling mean 6h,0.019730678573990242,mean_abs_shap,99
-target_aqi_24h,random_forest,pm2_5_lag_12h,PM2.5 lag 12h,0.01955831429093768,mean_abs_shap,100
-target_aqi_24h,random_forest,ozone_lag_3h,ozone lag 3h,0.018386793696984288,mean_abs_shap,101
-target_aqi_24h,random_forest,wind_speed_10m_lag_1h,Wind speed lag 1h,0.017861339871661053,mean_abs_shap,102
-target_aqi_24h,random_forest,pressure_msl_lag_12h,Pressure lag 12h,0.017065312203682036,mean_abs_shap,103
-target_aqi_24h,random_forest,sulphur_dioxide_lag_72h,SO2 lag 72h,0.016955688680993463,mean_abs_shap,104
-target_aqi_24h,random_forest,temperature_2m_lag_48h,Temperature lag 48h,0.01608883045159111,mean_abs_shap,105
-target_aqi_24h,random_forest,wind_direction_10m_lag_72h,Wind direction lag 72h,0.01597411344867367,mean_abs_shap,106
-target_aqi_24h,random_forest,wind_direction_10m,Wind direction,0.01590534607034875,mean_abs_shap,107
-target_aqi_24h,random_forest,relative_humidity_2m_lag_48h,Humidity lag 48h,0.015360436187212423,mean_abs_shap,108
-target_aqi_24h,random_forest,pm10_lag_3h,PM10 lag 3h,0.014643306088894774,mean_abs_shap,109
-target_aqi_24h,random_forest,pm2_5_lag_72h,PM2.5 lag 72h,0.014039712682688681,mean_abs_shap,110
-target_aqi_24h,random_forest,wind_direction_10m_lag_24h,Wind direction lag 24h,0.013962490146370713,mean_abs_shap,111
-target_aqi_24h,random_forest,cloud_cover_lag_48h,Cloud cover lag 48h,0.013829429837716551,mean_abs_shap,112
-target_aqi_24h,random_forest,temperature_2m_rolling_mean_12h,Temperature rolling mean 12h,0.013436488439371114,mean_abs_shap,113
-target_aqi_24h,random_forest,pm10_rolling_mean_6h,PM10 rolling mean 6h,0.012955827390273898,mean_abs_shap,114
-target_aqi_24h,random_forest,carbon_monoxide_lag_12h,CO lag 12h,0.01263810776633654,mean_abs_shap,115
-target_aqi_24h,random_forest,is_weekend,is weekend,0.012274670584206128,mean_abs_shap,116
-target_aqi_24h,random_forest,pm2_5_change_1h,PM2.5 change 1h,0.012226378121473251,mean_abs_shap,117
-target_aqi_24h,random_forest,pressure_msl_lag_48h,Pressure lag 48h,0.011844774135859078,mean_abs_shap,118
-target_aqi_24h,random_forest,temperature_2m_lag_72h,Temperature lag 72h,0.011792649917589779,mean_abs_shap,119
-target_aqi_24h,random_forest,temperature_2m_rolling_mean_3h,Temperature rolling mean 3h,0.011442542493945706,mean_abs_shap,120
-target_aqi_24h,random_forest,sulphur_dioxide_lag_24h,SO2 lag 24h,0.011311715480916296,mean_abs_shap,121
-target_aqi_24h,random_forest,wind_speed_10m_lag_3h,Wind speed lag 3h,0.011182839220778059,mean_abs_shap,122
-target_aqi_24h,random_forest,relative_humidity_2m_lag_72h,Humidity lag 72h,0.011061630863254112,mean_abs_shap,123
-target_aqi_24h,random_forest,carbon_monoxide,CO,0.010818260136468819,mean_abs_shap,124
-target_aqi_24h,random_forest,temperature_2m_lag_3h,Temperature lag 3h,0.010811102885199597,mean_abs_shap,125
-target_aqi_24h,random_forest,cloud_cover,Cloud cover,0.010751066917569028,mean_abs_shap,126
-target_aqi_24h,random_forest,pm10_lag_12h,PM10 lag 12h,0.010736110583969333,mean_abs_shap,127
-target_aqi_24h,random_forest,cloud_cover_lag_6h,Cloud cover lag 6h,0.01046615298754082,mean_abs_shap,128
-target_aqi_24h,random_forest,sulphur_dioxide_lag_12h,SO2 lag 12h,0.01039966134327351,mean_abs_shap,129
-target_aqi_24h,random_forest,pm10_rolling_mean_3h,PM10 rolling mean 3h,0.010113537656370809,mean_abs_shap,130
-target_aqi_24h,random_forest,ozone_lag_24h,ozone lag 24h,0.009737495839782796,mean_abs_shap,131
-target_aqi_24h,random_forest,pm2_5_lag_6h,PM2.5 lag 6h,0.009541453545252068,mean_abs_shap,132
-target_aqi_24h,random_forest,nitrogen_dioxide_lag_48h,NO2 lag 48h,0.009351700810073922,mean_abs_shap,133
-target_aqi_24h,random_forest,hour,hour,0.00930197583090994,mean_abs_shap,134
-target_aqi_24h,random_forest,ozone_lag_48h,ozone lag 48h,0.008935480348331725,mean_abs_shap,135
-target_aqi_24h,random_forest,carbon_monoxide_lag_6h,CO lag 6h,0.008836731179995078,mean_abs_shap,136
-target_aqi_24h,random_forest,cloud_cover_lag_1h,Cloud cover lag 1h,0.008748562306452639,mean_abs_shap,137
-target_aqi_24h,random_forest,nitrogen_dioxide_lag_72h,NO2 lag 72h,0.008683501334196462,mean_abs_shap,138
-target_aqi_24h,random_forest,temperature_2m,Temperature,0.00866648149391543,mean_abs_shap,139
-target_aqi_24h,random_forest,wind_speed_10m_lag_72h,Wind speed lag 72h,0.008647845540039178,mean_abs_shap,140
-target_aqi_24h,random_forest,temperature_2m_rolling_std_12h,Temperature rolling std 12h,0.008620179246480156,mean_abs_shap,141
-target_aqi_24h,random_forest,pm10_rolling_std_6h,PM10 rolling std 6h,0.008518056509427078,mean_abs_shap,142
-target_aqi_24h,random_forest,wind_direction_10m_lag_48h,Wind direction lag 48h,0.008491575569434175,mean_abs_shap,143
-target_aqi_24h,random_forest,temperature_2m_lag_1h,Temperature lag 1h,0.008443946416649141,mean_abs_shap,144
-target_aqi_24h,random_forest,nitrogen_dioxide_lag_12h,NO2 lag 12h,0.008429178480920918,mean_abs_shap,145
-target_aqi_24h,random_forest,pm10_change_1h,PM10 change 1h,0.008393727577354593,mean_abs_shap,146
-target_aqi_24h,random_forest,pm2_5_lag_3h,PM2.5 lag 3h,0.008312915527339631,mean_abs_shap,147
-target_aqi_24h,random_forest,pm2_5_rolling_mean_6h,PM2.5 rolling mean 6h,0.007579982915911728,mean_abs_shap,148
-target_aqi_24h,random_forest,wind_speed_10m_rolling_std_3h,Wind speed rolling std 3h,0.007391980844904987,mean_abs_shap,149
-target_aqi_24h,random_forest,pm10_lag_6h,PM10 lag 6h,0.007354334274354364,mean_abs_shap,150
-target_aqi_24h,random_forest,wind_speed_10m_lag_12h,Wind speed lag 12h,0.0070870724122841875,mean_abs_shap,151
-target_aqi_24h,random_forest,wind_speed_10m_lag_24h,Wind speed lag 24h,0.007054329446995245,mean_abs_shap,152
-target_aqi_24h,random_forest,ozone_lag_72h,ozone lag 72h,0.007037237151152028,mean_abs_shap,153
-target_aqi_24h,random_forest,pm2_5_rolling_std_6h,PM2.5 rolling std 6h,0.006583770374534593,mean_abs_shap,154
-target_aqi_24h,random_forest,cloud_cover_lag_72h,Cloud cover lag 72h,0.006287969418308796,mean_abs_shap,155
-target_aqi_24h,random_forest,carbon_monoxide_lag_72h,CO lag 72h,0.006000167649361103,mean_abs_shap,156
-target_aqi_24h,random_forest,wind_speed_10m_lag_6h,Wind speed lag 6h,0.005901380058976641,mean_abs_shap,157
-target_aqi_24h,random_forest,ozone_lag_1h,ozone lag 1h,0.005618549976680348,mean_abs_shap,158
-target_aqi_24h,random_forest,pm2_5_rolling_std_3h,PM2.5 rolling std 3h,0.005520106960347443,mean_abs_shap,159
-target_aqi_24h,random_forest,nitrogen_dioxide_lag_24h,NO2 lag 24h,0.005509269777074448,mean_abs_shap,160
-target_aqi_24h,random_forest,ozone,ozone,0.005114252929556211,mean_abs_shap,161
-target_aqi_24h,random_forest,pm10_rolling_std_3h,PM10 rolling std 3h,0.004878834291102791,mean_abs_shap,162
-target_aqi_24h,random_forest,us_aqi_rolling_std_3h,US AQI rolling std 3h,0.004802103755299985,mean_abs_shap,163
-target_aqi_24h,random_forest,carbon_monoxide_lag_1h,CO lag 1h,0.004699757337765804,mean_abs_shap,164
-target_aqi_24h,random_forest,carbon_monoxide_lag_24h,CO lag 24h,0.004653179942110884,mean_abs_shap,165
-target_aqi_24h,random_forest,nitrogen_dioxide,NO2,0.004600154979097394,mean_abs_shap,166
-target_aqi_24h,random_forest,nitrogen_dioxide_lag_3h,NO2 lag 3h,0.004538614295733806,mean_abs_shap,167
-target_aqi_24h,random_forest,carbon_monoxide_lag_3h,CO lag 3h,0.0044379086583785895,mean_abs_shap,168
-target_aqi_24h,random_forest,wind_speed_10m_lag_48h,Wind speed lag 48h,0.004435504962966094,mean_abs_shap,169
-target_aqi_24h,random_forest,temperature_2m_rolling_std_3h,Temperature rolling std 3h,0.004347573859132104,mean_abs_shap,170
-target_aqi_24h,random_forest,carbon_monoxide_lag_48h,CO lag 48h,0.004282457719837372,mean_abs_shap,171
-target_aqi_24h,random_forest,temperature_2m_rolling_std_6h,Temperature rolling std 6h,0.004075876094445147,mean_abs_shap,172
-target_aqi_24h,random_forest,nitrogen_dioxide_lag_1h,NO2 lag 1h,0.003737139012658373,mean_abs_shap,173
-target_aqi_24h,random_forest,precipitation_lag_48h,precipitation lag 48h,0.0009433328017477613,mean_abs_shap,174
-target_aqi_24h,random_forest,precipitation_lag_24h,precipitation lag 24h,4.2805119101279865e-05,mean_abs_shap,175
-target_aqi_24h,random_forest,precipitation_lag_72h,precipitation lag 72h,1.633760233764598e-05,mean_abs_shap,176
-target_aqi_24h,random_forest,precipitation_lag_6h,precipitation lag 6h,1.5173542302549262e-05,mean_abs_shap,177
-target_aqi_24h,random_forest,precipitation,precipitation,4.96866261024342e-06,mean_abs_shap,178
-target_aqi_24h,random_forest,precipitation_lag_12h,precipitation lag 12h,1.3791840613239524e-06,mean_abs_shap,179
-target_aqi_24h,random_forest,latitude,latitude,0.0,mean_abs_shap,180
-target_aqi_24h,random_forest,longitude,longitude,0.0,mean_abs_shap,181
-target_aqi_24h,random_forest,precipitation_lag_1h,precipitation lag 1h,0.0,mean_abs_shap,182
-target_aqi_24h,random_forest,precipitation_lag_3h,precipitation lag 3h,0.0,mean_abs_shap,183
-target_aqi_48h,random_forest,pm2_5_rolling_mean_12h,PM2.5 rolling mean 12h,5.513832619985801,mean_abs_shap,1
-target_aqi_48h,random_forest,us_aqi_rolling_mean_72h,US AQI rolling mean 72h,5.189826379136141,mean_abs_shap,2
-target_aqi_48h,random_forest,day_of_month,Day of month,3.899969928078944,mean_abs_shap,3
-target_aqi_48h,random_forest,pm2_5_rolling_mean_24h,PM2.5 rolling mean 24h,2.1799402549095137,mean_abs_shap,4
-target_aqi_48h,random_forest,temperature_2m_rolling_mean_48h,Temperature rolling mean 48h,1.8961703635567124,mean_abs_shap,5
-target_aqi_48h,random_forest,pm10_rolling_mean_48h,PM10 rolling mean 48h,1.6047787921193686,mean_abs_shap,6
-target_aqi_48h,random_forest,wind_speed_10m_rolling_std_72h,Wind speed rolling std 72h,0.7700389712154436,mean_abs_shap,7
-target_aqi_48h,random_forest,us_aqi_rolling_std_48h,US AQI rolling std 48h,0.6955896477492988,mean_abs_shap,8
-target_aqi_48h,random_forest,us_aqi,US AQI,0.551659216048576,mean_abs_shap,9
-target_aqi_48h,random_forest,pm10_rolling_std_48h,PM10 rolling std 48h,0.5435849429339428,mean_abs_shap,10
-target_aqi_48h,random_forest,pm10_rolling_mean_72h,PM10 rolling mean 72h,0.5402763500377425,mean_abs_shap,11
-target_aqi_48h,random_forest,temperature_2m_rolling_mean_24h,Temperature rolling mean 24h,0.528823592184867,mean_abs_shap,12
-target_aqi_48h,random_forest,pm10_rolling_std_72h,PM10 rolling std 72h,0.44737484952410234,mean_abs_shap,13
-target_aqi_48h,random_forest,pm2_5_rolling_std_72h,PM2.5 rolling std 72h,0.4037027816488547,mean_abs_shap,14
-target_aqi_48h,random_forest,wind_speed_10m_rolling_mean_72h,Wind speed rolling mean 72h,0.3804088898205486,mean_abs_shap,15
-target_aqi_48h,random_forest,temperature_2m_rolling_mean_72h,Temperature rolling mean 72h,0.3032310120906903,mean_abs_shap,16
-target_aqi_48h,random_forest,day_of_week,Day of week,0.2842426641738512,mean_abs_shap,17
-target_aqi_48h,random_forest,pm2_5_rolling_std_48h,PM2.5 rolling std 48h,0.26855491591240865,mean_abs_shap,18
-target_aqi_48h,random_forest,wind_direction_10m_lag_12h,Wind direction lag 12h,0.2520539831377298,mean_abs_shap,19
-target_aqi_48h,random_forest,us_aqi_lag_48h,US AQI lag 48h,0.24948613736639266,mean_abs_shap,20
-target_aqi_48h,random_forest,month,month,0.24236640691252914,mean_abs_shap,21
-target_aqi_48h,random_forest,pm2_5_rolling_std_24h,PM2.5 rolling std 24h,0.24038331072414965,mean_abs_shap,22
-target_aqi_48h,random_forest,pm2_5_rolling_std_12h,PM2.5 rolling std 12h,0.21704475413293958,mean_abs_shap,23
-target_aqi_48h,random_forest,us_aqi_rolling_mean_48h,US AQI rolling mean 48h,0.21592970333290343,mean_abs_shap,24
-target_aqi_48h,random_forest,temperature_2m_rolling_std_72h,Temperature rolling std 72h,0.21079161734755472,mean_abs_shap,25
-target_aqi_48h,random_forest,temperature_2m_rolling_std_24h,Temperature rolling std 24h,0.20239790055725246,mean_abs_shap,26
-target_aqi_48h,random_forest,pressure_msl_lag_3h,Pressure lag 3h,0.16793198937227538,mean_abs_shap,27
-target_aqi_48h,random_forest,temperature_2m_rolling_std_48h,Temperature rolling std 48h,0.15960590230440816,mean_abs_shap,28
-target_aqi_48h,random_forest,wind_speed_10m_rolling_std_48h,Wind speed rolling std 48h,0.15808508749446176,mean_abs_shap,29
-target_aqi_48h,random_forest,us_aqi_rolling_mean_12h,US AQI rolling mean 12h,0.13703867941508213,mean_abs_shap,30
-target_aqi_48h,random_forest,pm2_5_rolling_mean_72h,PM2.5 rolling mean 72h,0.13265443654217943,mean_abs_shap,31
-target_aqi_48h,random_forest,us_aqi_rolling_std_24h,US AQI rolling std 24h,0.12477296881621303,mean_abs_shap,32
-target_aqi_48h,random_forest,pressure_msl_lag_1h,Pressure lag 1h,0.11941988778427257,mean_abs_shap,33
-target_aqi_48h,random_forest,relative_humidity_2m_lag_1h,Humidity lag 1h,0.11776079607929037,mean_abs_shap,34
-target_aqi_48h,random_forest,us_aqi_lag_72h,US AQI lag 72h,0.11753051110253036,mean_abs_shap,35
-target_aqi_48h,random_forest,wind_speed_10m_rolling_mean_24h,Wind speed rolling mean 24h,0.11661903438147195,mean_abs_shap,36
-target_aqi_48h,random_forest,pm10_lag_24h,PM10 lag 24h,0.11307173924187645,mean_abs_shap,37
-target_aqi_48h,random_forest,us_aqi_rolling_mean_24h,US AQI rolling mean 24h,0.09650685978907017,mean_abs_shap,38
-target_aqi_48h,random_forest,sulphur_dioxide_lag_48h,SO2 lag 48h,0.09444736480584325,mean_abs_shap,39
-target_aqi_48h,random_forest,nitrogen_dioxide_lag_6h,NO2 lag 6h,0.09410691002613254,mean_abs_shap,40
-target_aqi_48h,random_forest,pm10_rolling_std_24h,PM10 rolling std 24h,0.09371030737527271,mean_abs_shap,41
-target_aqi_48h,random_forest,pm10_lag_72h,PM10 lag 72h,0.08591836825511029,mean_abs_shap,42
-target_aqi_48h,random_forest,is_weekend,is weekend,0.08341428855541816,mean_abs_shap,43
-target_aqi_48h,random_forest,wind_speed_10m_rolling_mean_12h,Wind speed rolling mean 12h,0.07626507156664122,mean_abs_shap,44
-target_aqi_48h,random_forest,us_aqi_rolling_std_12h,US AQI rolling std 12h,0.07611826593150159,mean_abs_shap,45
-target_aqi_48h,random_forest,us_aqi_rolling_std_72h,US AQI rolling std 72h,0.07225401150158228,mean_abs_shap,46
-target_aqi_48h,random_forest,relative_humidity_2m_lag_6h,Humidity lag 6h,0.07203526027444306,mean_abs_shap,47
-target_aqi_48h,random_forest,pm2_5_rolling_mean_48h,PM2.5 rolling mean 48h,0.07024722482464343,mean_abs_shap,48
-target_aqi_48h,random_forest,pm2_5_lag_12h,PM2.5 lag 12h,0.06601079265930829,mean_abs_shap,49
-target_aqi_48h,random_forest,wind_speed_10m_rolling_std_24h,Wind speed rolling std 24h,0.06572795703542814,mean_abs_shap,50
-target_aqi_48h,random_forest,relative_humidity_2m_lag_24h,Humidity lag 24h,0.06359323696747274,mean_abs_shap,51
-target_aqi_48h,random_forest,wind_direction_10m_lag_6h,Wind direction lag 6h,0.06035229401386646,mean_abs_shap,52
-target_aqi_48h,random_forest,pm2_5_rolling_mean_6h,PM2.5 rolling mean 6h,0.05969534176520267,mean_abs_shap,53
-target_aqi_48h,random_forest,aqi_change_24h,AQI change 24h,0.059646776817749304,mean_abs_shap,54
-target_aqi_48h,random_forest,pm10_lag_48h,PM10 lag 48h,0.05547299629916329,mean_abs_shap,55
-target_aqi_48h,random_forest,pressure_msl,Pressure,0.05477245274616654,mean_abs_shap,56
-target_aqi_48h,random_forest,pm10_rolling_mean_24h,PM10 rolling mean 24h,0.054354585214676315,mean_abs_shap,57
-target_aqi_48h,random_forest,us_aqi_lag_24h,US AQI lag 24h,0.05347796375670173,mean_abs_shap,58
-target_aqi_48h,random_forest,cloud_cover_lag_3h,Cloud cover lag 3h,0.050664870655388425,mean_abs_shap,59
-target_aqi_48h,random_forest,pm2_5_lag_24h,PM2.5 lag 24h,0.050591820687622066,mean_abs_shap,60
-target_aqi_48h,random_forest,temperature_2m_lag_12h,Temperature lag 12h,0.0489580410040792,mean_abs_shap,61
-target_aqi_48h,random_forest,relative_humidity_2m,Humidity,0.04860570714685255,mean_abs_shap,62
-target_aqi_48h,random_forest,aqi_change_1h,AQI change 1h,0.046139148685773665,mean_abs_shap,63
-target_aqi_48h,random_forest,relative_humidity_2m_lag_12h,Humidity lag 12h,0.04420798476953007,mean_abs_shap,64
-target_aqi_48h,random_forest,us_aqi_lag_12h,US AQI lag 12h,0.043982293556278966,mean_abs_shap,65
-target_aqi_48h,random_forest,relative_humidity_2m_lag_3h,Humidity lag 3h,0.04344298502757358,mean_abs_shap,66
-target_aqi_48h,random_forest,pm10_rolling_mean_6h,PM10 rolling mean 6h,0.0431792660679153,mean_abs_shap,67
-target_aqi_48h,random_forest,cloud_cover_lag_48h,Cloud cover lag 48h,0.042673749488008395,mean_abs_shap,68
-target_aqi_48h,random_forest,temperature_2m_rolling_mean_6h,Temperature rolling mean 6h,0.03972169245084491,mean_abs_shap,69
-target_aqi_48h,random_forest,pm10_rolling_mean_12h,PM10 rolling mean 12h,0.03928011421740194,mean_abs_shap,70
-target_aqi_48h,random_forest,ozone_lag_6h,ozone lag 6h,0.03863025630543236,mean_abs_shap,71
-target_aqi_48h,random_forest,wind_speed_10m_rolling_mean_48h,Wind speed rolling mean 48h,0.03851314940543596,mean_abs_shap,72
-target_aqi_48h,random_forest,relative_humidity_2m_lag_72h,Humidity lag 72h,0.03309150971521138,mean_abs_shap,73
-target_aqi_48h,random_forest,pressure_msl_lag_6h,Pressure lag 6h,0.03286926993708608,mean_abs_shap,74
-target_aqi_48h,random_forest,sulphur_dioxide,SO2,0.03247901325951983,mean_abs_shap,75
-target_aqi_48h,random_forest,wind_speed_10m_rolling_mean_6h,Wind speed rolling mean 6h,0.0317340058783585,mean_abs_shap,76
-target_aqi_48h,random_forest,temperature_2m_lag_6h,Temperature lag 6h,0.031671570204126094,mean_abs_shap,77
-target_aqi_48h,random_forest,us_aqi_lag_1h,US AQI lag 1h,0.031533369515167664,mean_abs_shap,78
-target_aqi_48h,random_forest,pressure_msl_lag_12h,Pressure lag 12h,0.030978458549125093,mean_abs_shap,79
-target_aqi_48h,random_forest,us_aqi_lag_6h,US AQI lag 6h,0.03069273557719033,mean_abs_shap,80
-target_aqi_48h,random_forest,cloud_cover_lag_12h,Cloud cover lag 12h,0.030189439497663426,mean_abs_shap,81
-target_aqi_48h,random_forest,us_aqi_rolling_mean_3h,US AQI rolling mean 3h,0.027789447934924084,mean_abs_shap,82
-target_aqi_48h,random_forest,pm10_rolling_mean_3h,PM10 rolling mean 3h,0.026915301677335315,mean_abs_shap,83
-target_aqi_48h,random_forest,sulphur_dioxide_lag_1h,SO2 lag 1h,0.026713946427221778,mean_abs_shap,84
-target_aqi_48h,random_forest,pm10_rolling_std_12h,PM10 rolling std 12h,0.02537360732190544,mean_abs_shap,85
-target_aqi_48h,random_forest,us_aqi_rolling_mean_6h,US AQI rolling mean 6h,0.024545959663173317,mean_abs_shap,86
-target_aqi_48h,random_forest,cloud_cover,Cloud cover,0.024053102119224887,mean_abs_shap,87
-target_aqi_48h,random_forest,pressure_msl_lag_72h,Pressure lag 72h,0.023212531404253726,mean_abs_shap,88
-target_aqi_48h,random_forest,pressure_msl_lag_48h,Pressure lag 48h,0.02288263802026366,mean_abs_shap,89
-target_aqi_48h,random_forest,us_aqi_rolling_std_6h,US AQI rolling std 6h,0.022667564022006814,mean_abs_shap,90
-target_aqi_48h,random_forest,cloud_cover_lag_1h,Cloud cover lag 1h,0.022230885537236705,mean_abs_shap,91
-target_aqi_48h,random_forest,pm2_5_lag_72h,PM2.5 lag 72h,0.0214284630238238,mean_abs_shap,92
-target_aqi_48h,random_forest,temperature_2m_rolling_mean_12h,Temperature rolling mean 12h,0.021280610256449128,mean_abs_shap,93
-target_aqi_48h,random_forest,wind_speed_10m_rolling_std_12h,Wind speed rolling std 12h,0.02084904391078163,mean_abs_shap,94
-target_aqi_48h,random_forest,carbon_monoxide_lag_12h,CO lag 12h,0.020573906609591103,mean_abs_shap,95
-target_aqi_48h,random_forest,wind_direction_10m_lag_72h,Wind direction lag 72h,0.020282845126157297,mean_abs_shap,96
-target_aqi_48h,random_forest,wind_speed_10m_lag_48h,Wind speed lag 48h,0.019695272027151222,mean_abs_shap,97
-target_aqi_48h,random_forest,wind_speed_10m_rolling_mean_3h,Wind speed rolling mean 3h,0.019566045459567086,mean_abs_shap,98
-target_aqi_48h,random_forest,us_aqi_lag_3h,US AQI lag 3h,0.018370693451370754,mean_abs_shap,99
-target_aqi_48h,random_forest,pressure_msl_lag_24h,Pressure lag 24h,0.017969196598777906,mean_abs_shap,100
-target_aqi_48h,random_forest,sulphur_dioxide_lag_72h,SO2 lag 72h,0.017688797555538347,mean_abs_shap,101
-target_aqi_48h,random_forest,pm10_lag_3h,PM10 lag 3h,0.01736908130546823,mean_abs_shap,102
-target_aqi_48h,random_forest,wind_direction_10m_lag_3h,Wind direction lag 3h,0.01716962245891724,mean_abs_shap,103
-target_aqi_48h,random_forest,pm10_lag_1h,PM10 lag 1h,0.017012560913832173,mean_abs_shap,104
-target_aqi_48h,random_forest,cloud_cover_lag_6h,Cloud cover lag 6h,0.01680408726031521,mean_abs_shap,105
-target_aqi_48h,random_forest,wind_direction_10m,Wind direction,0.016418063998976478,mean_abs_shap,106
-target_aqi_48h,random_forest,us_aqi_rolling_std_3h,US AQI rolling std 3h,0.0161737308741728,mean_abs_shap,107
-target_aqi_48h,random_forest,wind_speed_10m_rolling_std_6h,Wind speed rolling std 6h,0.01570804576360256,mean_abs_shap,108
-target_aqi_48h,random_forest,sulphur_dioxide_lag_24h,SO2 lag 24h,0.015620522758201123,mean_abs_shap,109
-target_aqi_48h,random_forest,wind_speed_10m_lag_3h,Wind speed lag 3h,0.015387774086094767,mean_abs_shap,110
-target_aqi_48h,random_forest,sulphur_dioxide_lag_12h,SO2 lag 12h,0.015084628352230645,mean_abs_shap,111
-target_aqi_48h,random_forest,ozone_lag_24h,ozone lag 24h,0.014027321828580777,mean_abs_shap,112
-target_aqi_48h,random_forest,pm10_lag_12h,PM10 lag 12h,0.013881553740665234,mean_abs_shap,113
-target_aqi_48h,random_forest,pm2_5_lag_1h,PM2.5 lag 1h,0.013694683753057985,mean_abs_shap,114
-target_aqi_48h,random_forest,pm2_5_rolling_std_6h,PM2.5 rolling std 6h,0.013394443216946708,mean_abs_shap,115
-target_aqi_48h,random_forest,wind_speed_10m_lag_72h,Wind speed lag 72h,0.013389685972064335,mean_abs_shap,116
-target_aqi_48h,random_forest,ozone_lag_12h,ozone lag 12h,0.01337637619917057,mean_abs_shap,117
-target_aqi_48h,random_forest,pm2_5,PM2.5,0.012805000453296777,mean_abs_shap,118
-target_aqi_48h,random_forest,pm10,PM10,0.012548770692856875,mean_abs_shap,119
-target_aqi_48h,random_forest,pm2_5_lag_48h,PM2.5 lag 48h,0.01236293828378574,mean_abs_shap,120
-target_aqi_48h,random_forest,wind_direction_10m_lag_24h,Wind direction lag 24h,0.012314596718208708,mean_abs_shap,121
-target_aqi_48h,random_forest,wind_speed_10m_lag_12h,Wind speed lag 12h,0.01224867351319469,mean_abs_shap,122
-target_aqi_48h,random_forest,sulphur_dioxide_lag_3h,SO2 lag 3h,0.012039485640429733,mean_abs_shap,123
-target_aqi_48h,random_forest,pm10_lag_6h,PM10 lag 6h,0.01187928453718587,mean_abs_shap,124
-target_aqi_48h,random_forest,pm2_5_rolling_mean_3h,PM2.5 rolling mean 3h,0.011845678798413162,mean_abs_shap,125
-target_aqi_48h,random_forest,pm10_rolling_std_3h,PM10 rolling std 3h,0.011693840525247612,mean_abs_shap,126
-target_aqi_48h,random_forest,relative_humidity_2m_lag_48h,Humidity lag 48h,0.011446401734256994,mean_abs_shap,127
-target_aqi_48h,random_forest,temperature_2m_lag_24h,Temperature lag 24h,0.011211638110623144,mean_abs_shap,128
-target_aqi_48h,random_forest,wind_speed_10m_lag_6h,Wind speed lag 6h,0.010759598997560628,mean_abs_shap,129
-target_aqi_48h,random_forest,carbon_monoxide_lag_1h,CO lag 1h,0.010326141635798225,mean_abs_shap,130
-target_aqi_48h,random_forest,carbon_monoxide,CO,0.010285320295410906,mean_abs_shap,131
-target_aqi_48h,random_forest,sulphur_dioxide_lag_6h,SO2 lag 6h,0.00998993644472146,mean_abs_shap,132
-target_aqi_48h,random_forest,carbon_monoxide_lag_3h,CO lag 3h,0.009600572023539849,mean_abs_shap,133
-target_aqi_48h,random_forest,wind_direction_10m_lag_1h,Wind direction lag 1h,0.009411417978874752,mean_abs_shap,134
-target_aqi_48h,random_forest,carbon_monoxide_lag_48h,CO lag 48h,0.008740699577160286,mean_abs_shap,135
-target_aqi_48h,random_forest,pm10_rolling_std_6h,PM10 rolling std 6h,0.008314162252595653,mean_abs_shap,136
-target_aqi_48h,random_forest,pm2_5_change_1h,PM2.5 change 1h,0.008086470598759492,mean_abs_shap,137
-target_aqi_48h,random_forest,wind_speed_10m_lag_1h,Wind speed lag 1h,0.007915032073198264,mean_abs_shap,138
-target_aqi_48h,random_forest,temperature_2m_lag_72h,Temperature lag 72h,0.00783590123148782,mean_abs_shap,139
-target_aqi_48h,random_forest,nitrogen_dioxide,NO2,0.007734553710525752,mean_abs_shap,140
-target_aqi_48h,random_forest,wind_direction_10m_lag_48h,Wind direction lag 48h,0.007732473653017036,mean_abs_shap,141
-target_aqi_48h,random_forest,cloud_cover_lag_72h,Cloud cover lag 72h,0.007724596257692225,mean_abs_shap,142
-target_aqi_48h,random_forest,temperature_2m_rolling_std_6h,Temperature rolling std 6h,0.00764787823857813,mean_abs_shap,143
-target_aqi_48h,random_forest,ozone_lag_48h,ozone lag 48h,0.0076318775756743125,mean_abs_shap,144
-target_aqi_48h,random_forest,hour,hour,0.0075466177059255145,mean_abs_shap,145
-target_aqi_48h,random_forest,pm2_5_lag_6h,PM2.5 lag 6h,0.007319277386224484,mean_abs_shap,146
-target_aqi_48h,random_forest,temperature_2m_rolling_std_3h,Temperature rolling std 3h,0.007266339033495497,mean_abs_shap,147
-target_aqi_48h,random_forest,nitrogen_dioxide_lag_24h,NO2 lag 24h,0.007185633719064634,mean_abs_shap,148
-target_aqi_48h,random_forest,ozone_lag_72h,ozone lag 72h,0.00715687661885588,mean_abs_shap,149
-target_aqi_48h,random_forest,ozone_lag_3h,ozone lag 3h,0.007064486480168008,mean_abs_shap,150
-target_aqi_48h,random_forest,cloud_cover_lag_24h,Cloud cover lag 24h,0.006999778433098829,mean_abs_shap,151
-target_aqi_48h,random_forest,nitrogen_dioxide_lag_12h,NO2 lag 12h,0.006852247399229474,mean_abs_shap,152
-target_aqi_48h,random_forest,temperature_2m,Temperature,0.006661483009813865,mean_abs_shap,153
-target_aqi_48h,random_forest,temperature_2m_lag_3h,Temperature lag 3h,0.0066384150677781155,mean_abs_shap,154
-target_aqi_48h,random_forest,temperature_2m_lag_1h,Temperature lag 1h,0.006374824292807876,mean_abs_shap,155
-target_aqi_48h,random_forest,nitrogen_dioxide_lag_3h,NO2 lag 3h,0.006284402283616972,mean_abs_shap,156
-target_aqi_48h,random_forest,temperature_2m_rolling_mean_3h,Temperature rolling mean 3h,0.005815178666707161,mean_abs_shap,157
-target_aqi_48h,random_forest,carbon_monoxide_lag_72h,CO lag 72h,0.005700224888075788,mean_abs_shap,158
-target_aqi_48h,random_forest,wind_speed_10m_lag_24h,Wind speed lag 24h,0.0056447099902183035,mean_abs_shap,159
-target_aqi_48h,random_forest,wind_speed_10m,Wind speed,0.005542873808338906,mean_abs_shap,160
-target_aqi_48h,random_forest,nitrogen_dioxide_lag_1h,NO2 lag 1h,0.00539307490527292,mean_abs_shap,161
-target_aqi_48h,random_forest,nitrogen_dioxide_lag_72h,NO2 lag 72h,0.005315974736709738,mean_abs_shap,162
-target_aqi_48h,random_forest,pm2_5_lag_3h,PM2.5 lag 3h,0.005257128061026691,mean_abs_shap,163
-target_aqi_48h,random_forest,ozone,ozone,0.00510071090931879,mean_abs_shap,164
-target_aqi_48h,random_forest,ozone_lag_1h,ozone lag 1h,0.004832288174392118,mean_abs_shap,165
-target_aqi_48h,random_forest,nitrogen_dioxide_lag_48h,NO2 lag 48h,0.0044985400682133955,mean_abs_shap,166
-target_aqi_48h,random_forest,carbon_monoxide_lag_24h,CO lag 24h,0.00446040629724933,mean_abs_shap,167
-target_aqi_48h,random_forest,carbon_monoxide_lag_6h,CO lag 6h,0.004184634510280571,mean_abs_shap,168
-target_aqi_48h,random_forest,temperature_2m_lag_48h,Temperature lag 48h,0.003927896384777376,mean_abs_shap,169
-target_aqi_48h,random_forest,temperature_2m_rolling_std_12h,Temperature rolling std 12h,0.0036423681732820354,mean_abs_shap,170
-target_aqi_48h,random_forest,wind_speed_10m_rolling_std_3h,Wind speed rolling std 3h,0.0034269524557653404,mean_abs_shap,171
-target_aqi_48h,random_forest,pm2_5_rolling_std_3h,PM2.5 rolling std 3h,0.0034096141428727983,mean_abs_shap,172
-target_aqi_48h,random_forest,pm10_change_1h,PM10 change 1h,0.0030421549828757674,mean_abs_shap,173
-target_aqi_48h,random_forest,precipitation_lag_24h,precipitation lag 24h,0.0006348253367011234,mean_abs_shap,174
-target_aqi_48h,random_forest,precipitation_lag_48h,precipitation lag 48h,0.00017771853438879178,mean_abs_shap,175
-target_aqi_48h,random_forest,precipitation_lag_3h,precipitation lag 3h,2.1048915538052454e-05,mean_abs_shap,176
-target_aqi_48h,random_forest,precipitation,precipitation,1.8072769322937467e-05,mean_abs_shap,177
-target_aqi_48h,random_forest,precipitation_lag_6h,precipitation lag 6h,1.0132317249505722e-05,mean_abs_shap,178
-target_aqi_48h,random_forest,precipitation_lag_12h,precipitation lag 12h,1.9260439981297633e-06,mean_abs_shap,179
-target_aqi_48h,random_forest,precipitation_lag_1h,precipitation lag 1h,1.4580034752797314e-06,mean_abs_shap,180
-target_aqi_48h,random_forest,latitude,latitude,0.0,mean_abs_shap,181
-target_aqi_48h,random_forest,longitude,longitude,0.0,mean_abs_shap,182
-target_aqi_48h,random_forest,precipitation_lag_72h,precipitation lag 72h,0.0,mean_abs_shap,183
-target_aqi_72h,random_forest,day_of_month,Day of month,7.843254865739449,mean_abs_shap,1
-target_aqi_72h,random_forest,us_aqi_rolling_mean_72h,US AQI rolling mean 72h,2.8220789612158517,mean_abs_shap,2
-target_aqi_72h,random_forest,pm10_rolling_mean_72h,PM10 rolling mean 72h,1.3168038243092453,mean_abs_shap,3
-target_aqi_72h,random_forest,wind_speed_10m_rolling_std_48h,Wind speed rolling std 48h,0.9846360093769465,mean_abs_shap,4
-target_aqi_72h,random_forest,pm10_rolling_std_48h,PM10 rolling std 48h,0.8257905320312587,mean_abs_shap,5
-target_aqi_72h,random_forest,temperature_2m_rolling_mean_24h,Temperature rolling mean 24h,0.49879351125004556,mean_abs_shap,6
-target_aqi_72h,random_forest,pm2_5_rolling_mean_72h,PM2.5 rolling mean 72h,0.4891800175039768,mean_abs_shap,7
-target_aqi_72h,random_forest,wind_speed_10m_rolling_mean_72h,Wind speed rolling mean 72h,0.4327152069858311,mean_abs_shap,8
-target_aqi_72h,random_forest,pm10_rolling_std_72h,PM10 rolling std 72h,0.4156434479701416,mean_abs_shap,9
-target_aqi_72h,random_forest,us_aqi_rolling_std_48h,US AQI rolling std 48h,0.3786652453279767,mean_abs_shap,10
-target_aqi_72h,random_forest,us_aqi_rolling_std_24h,US AQI rolling std 24h,0.3506311176150167,mean_abs_shap,11
-target_aqi_72h,random_forest,us_aqi,US AQI,0.3488788076928654,mean_abs_shap,12
-target_aqi_72h,random_forest,pm10_rolling_mean_24h,PM10 rolling mean 24h,0.3478923573896613,mean_abs_shap,13
-target_aqi_72h,random_forest,pressure_msl_lag_12h,Pressure lag 12h,0.32969829575651044,mean_abs_shap,14
-target_aqi_72h,random_forest,pm2_5_rolling_std_72h,PM2.5 rolling std 72h,0.311006792777143,mean_abs_shap,15
-target_aqi_72h,random_forest,pm10_rolling_mean_48h,PM10 rolling mean 48h,0.3034139666844292,mean_abs_shap,16
-target_aqi_72h,random_forest,pressure_msl_lag_3h,Pressure lag 3h,0.3012453547030626,mean_abs_shap,17
-target_aqi_72h,random_forest,day_of_week,Day of week,0.29084248661456513,mean_abs_shap,18
-target_aqi_72h,random_forest,temperature_2m_rolling_mean_48h,Temperature rolling mean 48h,0.28182347371063876,mean_abs_shap,19
-target_aqi_72h,random_forest,wind_direction_10m_lag_12h,Wind direction lag 12h,0.27397608085585484,mean_abs_shap,20
-target_aqi_72h,random_forest,pressure_msl_lag_6h,Pressure lag 6h,0.2667126578375973,mean_abs_shap,21
-target_aqi_72h,random_forest,wind_speed_10m_rolling_mean_24h,Wind speed rolling mean 24h,0.24232815419596346,mean_abs_shap,22
-target_aqi_72h,random_forest,sulphur_dioxide_lag_6h,SO2 lag 6h,0.21446886976193563,mean_abs_shap,23
-target_aqi_72h,random_forest,us_aqi_lag_48h,US AQI lag 48h,0.2137198169314926,mean_abs_shap,24
-target_aqi_72h,random_forest,is_weekend,is weekend,0.21126364855158097,mean_abs_shap,25
-target_aqi_72h,random_forest,us_aqi_rolling_mean_48h,US AQI rolling mean 48h,0.20653590428402535,mean_abs_shap,26
-target_aqi_72h,random_forest,pm2_5_rolling_mean_12h,PM2.5 rolling mean 12h,0.20571547763413323,mean_abs_shap,27
-target_aqi_72h,random_forest,pressure_msl,Pressure,0.20166825973850658,mean_abs_shap,28
-target_aqi_72h,random_forest,pressure_msl_lag_1h,Pressure lag 1h,0.18668006669711396,mean_abs_shap,29
-target_aqi_72h,random_forest,temperature_2m_rolling_mean_72h,Temperature rolling mean 72h,0.1854175189372256,mean_abs_shap,30
-target_aqi_72h,random_forest,wind_speed_10m_rolling_std_24h,Wind speed rolling std 24h,0.17582766475370407,mean_abs_shap,31
-target_aqi_72h,random_forest,pm2_5_rolling_mean_48h,PM2.5 rolling mean 48h,0.17364232545857217,mean_abs_shap,32
-target_aqi_72h,random_forest,wind_speed_10m_rolling_mean_48h,Wind speed rolling mean 48h,0.1647940930660522,mean_abs_shap,33
-target_aqi_72h,random_forest,pm2_5_rolling_std_48h,PM2.5 rolling std 48h,0.12701583985715573,mean_abs_shap,34
-target_aqi_72h,random_forest,pm10_rolling_std_24h,PM10 rolling std 24h,0.1233451767772075,mean_abs_shap,35
-target_aqi_72h,random_forest,wind_speed_10m_rolling_std_72h,Wind speed rolling std 72h,0.12259056891037345,mean_abs_shap,36
-target_aqi_72h,random_forest,us_aqi_lag_1h,US AQI lag 1h,0.11980868397317122,mean_abs_shap,37
-target_aqi_72h,random_forest,us_aqi_lag_24h,US AQI lag 24h,0.11884050802909016,mean_abs_shap,38
-target_aqi_72h,random_forest,us_aqi_lag_72h,US AQI lag 72h,0.09642341356585013,mean_abs_shap,39
-target_aqi_72h,random_forest,pm2_5_lag_12h,PM2.5 lag 12h,0.08917932198109944,mean_abs_shap,40
-target_aqi_72h,random_forest,pm2_5_rolling_mean_24h,PM2.5 rolling mean 24h,0.08485012539211641,mean_abs_shap,41
-target_aqi_72h,random_forest,pm2_5_rolling_std_24h,PM2.5 rolling std 24h,0.07978423482760315,mean_abs_shap,42
-target_aqi_72h,random_forest,us_aqi_rolling_mean_12h,US AQI rolling mean 12h,0.07832524350559107,mean_abs_shap,43
-target_aqi_72h,random_forest,ozone_lag_6h,ozone lag 6h,0.077511334736048,mean_abs_shap,44
-target_aqi_72h,random_forest,relative_humidity_2m_lag_48h,Humidity lag 48h,0.07441170210893458,mean_abs_shap,45
-target_aqi_72h,random_forest,us_aqi_rolling_mean_24h,US AQI rolling mean 24h,0.07340809422832678,mean_abs_shap,46
-target_aqi_72h,random_forest,temperature_2m_lag_6h,Temperature lag 6h,0.07232445835334368,mean_abs_shap,47
-target_aqi_72h,random_forest,us_aqi_rolling_std_6h,US AQI rolling std 6h,0.06269923383818035,mean_abs_shap,48
-target_aqi_72h,random_forest,pm10_rolling_mean_6h,PM10 rolling mean 6h,0.061960948291904946,mean_abs_shap,49
-target_aqi_72h,random_forest,sulphur_dioxide_lag_24h,SO2 lag 24h,0.06046647507639098,mean_abs_shap,50
-target_aqi_72h,random_forest,us_aqi_rolling_std_72h,US AQI rolling std 72h,0.06037759604067135,mean_abs_shap,51
-target_aqi_72h,random_forest,pm10_rolling_mean_12h,PM10 rolling mean 12h,0.059045782911250407,mean_abs_shap,52
-target_aqi_72h,random_forest,temperature_2m_rolling_std_24h,Temperature rolling std 24h,0.055284519252039525,mean_abs_shap,53
-target_aqi_72h,random_forest,pm2_5_rolling_std_12h,PM2.5 rolling std 12h,0.05150561705073493,mean_abs_shap,54
-target_aqi_72h,random_forest,pm2_5_rolling_mean_6h,PM2.5 rolling mean 6h,0.044231998928703886,mean_abs_shap,55
-target_aqi_72h,random_forest,temperature_2m_rolling_std_48h,Temperature rolling std 48h,0.04389471888481704,mean_abs_shap,56
-target_aqi_72h,random_forest,cloud_cover_lag_12h,Cloud cover lag 12h,0.04206259336962128,mean_abs_shap,57
-target_aqi_72h,random_forest,pressure_msl_lag_24h,Pressure lag 24h,0.041143735441492024,mean_abs_shap,58
-target_aqi_72h,random_forest,temperature_2m_rolling_std_72h,Temperature rolling std 72h,0.04087831811838689,mean_abs_shap,59
-target_aqi_72h,random_forest,relative_humidity_2m_lag_72h,Humidity lag 72h,0.039541038093075284,mean_abs_shap,60
-target_aqi_72h,random_forest,wind_direction_10m_lag_3h,Wind direction lag 3h,0.038681890421604574,mean_abs_shap,61
-target_aqi_72h,random_forest,nitrogen_dioxide_lag_48h,NO2 lag 48h,0.037564855424748536,mean_abs_shap,62
-target_aqi_72h,random_forest,temperature_2m_lag_12h,Temperature lag 12h,0.03721449129472815,mean_abs_shap,63
-target_aqi_72h,random_forest,aqi_change_24h,AQI change 24h,0.03675639754297701,mean_abs_shap,64
-target_aqi_72h,random_forest,pm10_rolling_mean_3h,PM10 rolling mean 3h,0.035963347779631755,mean_abs_shap,65
-target_aqi_72h,random_forest,relative_humidity_2m_lag_24h,Humidity lag 24h,0.03550571625455976,mean_abs_shap,66
-target_aqi_72h,random_forest,wind_speed_10m_rolling_std_12h,Wind speed rolling std 12h,0.0332868507460586,mean_abs_shap,67
-target_aqi_72h,random_forest,pm2_5_lag_72h,PM2.5 lag 72h,0.03280292968553454,mean_abs_shap,68
-target_aqi_72h,random_forest,pm10_lag_12h,PM10 lag 12h,0.03190339697368477,mean_abs_shap,69
-target_aqi_72h,random_forest,us_aqi_rolling_std_12h,US AQI rolling std 12h,0.0313880377649472,mean_abs_shap,70
-target_aqi_72h,random_forest,cloud_cover_lag_48h,Cloud cover lag 48h,0.02976120730692887,mean_abs_shap,71
-target_aqi_72h,random_forest,pm10_lag_24h,PM10 lag 24h,0.02879378782962302,mean_abs_shap,72
-target_aqi_72h,random_forest,pm2_5,PM2.5,0.02874234657214273,mean_abs_shap,73
-target_aqi_72h,random_forest,relative_humidity_2m_lag_12h,Humidity lag 12h,0.028572414344802764,mean_abs_shap,74
-target_aqi_72h,random_forest,us_aqi_rolling_mean_3h,US AQI rolling mean 3h,0.026976805738269185,mean_abs_shap,75
-target_aqi_72h,random_forest,relative_humidity_2m_lag_6h,Humidity lag 6h,0.026934222414632364,mean_abs_shap,76
-target_aqi_72h,random_forest,us_aqi_lag_3h,US AQI lag 3h,0.026823700800934713,mean_abs_shap,77
-target_aqi_72h,random_forest,relative_humidity_2m,Humidity,0.026567619404724546,mean_abs_shap,78
-target_aqi_72h,random_forest,wind_direction_10m_lag_6h,Wind direction lag 6h,0.02629187875181521,mean_abs_shap,79
-target_aqi_72h,random_forest,hour,hour,0.02597916755117606,mean_abs_shap,80
-target_aqi_72h,random_forest,us_aqi_rolling_mean_6h,US AQI rolling mean 6h,0.025642868044512577,mean_abs_shap,81
-target_aqi_72h,random_forest,pm2_5_lag_3h,PM2.5 lag 3h,0.024305823924451422,mean_abs_shap,82
-target_aqi_72h,random_forest,wind_speed_10m_rolling_mean_12h,Wind speed rolling mean 12h,0.023236059010262954,mean_abs_shap,83
-target_aqi_72h,random_forest,pm10_lag_6h,PM10 lag 6h,0.022189240612281322,mean_abs_shap,84
-target_aqi_72h,random_forest,us_aqi_lag_12h,US AQI lag 12h,0.021988185177820127,mean_abs_shap,85
-target_aqi_72h,random_forest,pm10_rolling_std_12h,PM10 rolling std 12h,0.021826598752914518,mean_abs_shap,86
-target_aqi_72h,random_forest,carbon_monoxide_lag_12h,CO lag 12h,0.021507339468090303,mean_abs_shap,87
-target_aqi_72h,random_forest,nitrogen_dioxide_lag_6h,NO2 lag 6h,0.01881732316130591,mean_abs_shap,88
-target_aqi_72h,random_forest,wind_speed_10m_lag_24h,Wind speed lag 24h,0.01851532551972177,mean_abs_shap,89
-target_aqi_72h,random_forest,wind_speed_10m_rolling_mean_6h,Wind speed rolling mean 6h,0.01844357946424029,mean_abs_shap,90
-target_aqi_72h,random_forest,aqi_change_1h,AQI change 1h,0.018400133743411498,mean_abs_shap,91
-target_aqi_72h,random_forest,us_aqi_lag_6h,US AQI lag 6h,0.01835313336050603,mean_abs_shap,92
-target_aqi_72h,random_forest,sulphur_dioxide_lag_12h,SO2 lag 12h,0.018007984053139553,mean_abs_shap,93
-target_aqi_72h,random_forest,pm10,PM10,0.0171563752938337,mean_abs_shap,94
-target_aqi_72h,random_forest,pm2_5_rolling_mean_3h,PM2.5 rolling mean 3h,0.01550301516901948,mean_abs_shap,95
-target_aqi_72h,random_forest,pm2_5_lag_1h,PM2.5 lag 1h,0.01540234577317668,mean_abs_shap,96
-target_aqi_72h,random_forest,wind_direction_10m_lag_24h,Wind direction lag 24h,0.015135770229526481,mean_abs_shap,97
-target_aqi_72h,random_forest,month,month,0.014821223745408701,mean_abs_shap,98
-target_aqi_72h,random_forest,sulphur_dioxide_lag_72h,SO2 lag 72h,0.01471770577661855,mean_abs_shap,99
-target_aqi_72h,random_forest,ozone_lag_12h,ozone lag 12h,0.014518559079493785,mean_abs_shap,100
-target_aqi_72h,random_forest,pressure_msl_lag_72h,Pressure lag 72h,0.014220452127878173,mean_abs_shap,101
-target_aqi_72h,random_forest,temperature_2m_rolling_mean_6h,Temperature rolling mean 6h,0.014135477578869581,mean_abs_shap,102
-target_aqi_72h,random_forest,sulphur_dioxide_lag_48h,SO2 lag 48h,0.014037697525729344,mean_abs_shap,103
-target_aqi_72h,random_forest,wind_speed_10m_lag_3h,Wind speed lag 3h,0.013773423653929875,mean_abs_shap,104
-target_aqi_72h,random_forest,pm10_lag_1h,PM10 lag 1h,0.013755565519577514,mean_abs_shap,105
-target_aqi_72h,random_forest,temperature_2m,Temperature,0.01374588539320049,mean_abs_shap,106
-target_aqi_72h,random_forest,temperature_2m_rolling_mean_12h,Temperature rolling mean 12h,0.013304976343638,mean_abs_shap,107
-target_aqi_72h,random_forest,sulphur_dioxide_lag_3h,SO2 lag 3h,0.013154948915649002,mean_abs_shap,108
-target_aqi_72h,random_forest,wind_direction_10m_lag_48h,Wind direction lag 48h,0.012930787318977463,mean_abs_shap,109
-target_aqi_72h,random_forest,pm10_lag_3h,PM10 lag 3h,0.012827432147947567,mean_abs_shap,110
-target_aqi_72h,random_forest,cloud_cover_lag_72h,Cloud cover lag 72h,0.01274138079672762,mean_abs_shap,111
-target_aqi_72h,random_forest,ozone_lag_72h,ozone lag 72h,0.012583141455872285,mean_abs_shap,112
-target_aqi_72h,random_forest,wind_direction_10m_lag_72h,Wind direction lag 72h,0.012479917880929742,mean_abs_shap,113
-target_aqi_72h,random_forest,relative_humidity_2m_lag_3h,Humidity lag 3h,0.012270431671210879,mean_abs_shap,114
-target_aqi_72h,random_forest,ozone_lag_3h,ozone lag 3h,0.012099777646542104,mean_abs_shap,115
-target_aqi_72h,random_forest,pm10_lag_72h,PM10 lag 72h,0.012083146791378792,mean_abs_shap,116
-target_aqi_72h,random_forest,pm2_5_lag_24h,PM2.5 lag 24h,0.011843016173066054,mean_abs_shap,117
-target_aqi_72h,random_forest,carbon_monoxide_lag_6h,CO lag 6h,0.011816791265587585,mean_abs_shap,118
-target_aqi_72h,random_forest,temperature_2m_lag_48h,Temperature lag 48h,0.011322020449930298,mean_abs_shap,119
-target_aqi_72h,random_forest,pm10_lag_48h,PM10 lag 48h,0.011207400440589146,mean_abs_shap,120
-target_aqi_72h,random_forest,sulphur_dioxide,SO2,0.010274862761402902,mean_abs_shap,121
-target_aqi_72h,random_forest,us_aqi_rolling_std_3h,US AQI rolling std 3h,0.00984397512093665,mean_abs_shap,122
-target_aqi_72h,random_forest,pm2_5_rolling_std_3h,PM2.5 rolling std 3h,0.009796802723757636,mean_abs_shap,123
-target_aqi_72h,random_forest,cloud_cover_lag_1h,Cloud cover lag 1h,0.009712894544071433,mean_abs_shap,124
-target_aqi_72h,random_forest,sulphur_dioxide_lag_1h,SO2 lag 1h,0.009695449128229446,mean_abs_shap,125
-target_aqi_72h,random_forest,cloud_cover_lag_3h,Cloud cover lag 3h,0.009357131238762688,mean_abs_shap,126
-target_aqi_72h,random_forest,temperature_2m_rolling_std_12h,Temperature rolling std 12h,0.009323937956877096,mean_abs_shap,127
-target_aqi_72h,random_forest,cloud_cover,Cloud cover,0.009212644005623471,mean_abs_shap,128
-target_aqi_72h,random_forest,pm2_5_lag_6h,PM2.5 lag 6h,0.009180999389090278,mean_abs_shap,129
-target_aqi_72h,random_forest,nitrogen_dioxide_lag_3h,NO2 lag 3h,0.008809162187586067,mean_abs_shap,130
-target_aqi_72h,random_forest,pm2_5_lag_48h,PM2.5 lag 48h,0.008546435668601462,mean_abs_shap,131
-target_aqi_72h,random_forest,pressure_msl_lag_48h,Pressure lag 48h,0.008495321308772197,mean_abs_shap,132
-target_aqi_72h,random_forest,wind_speed_10m_lag_48h,Wind speed lag 48h,0.008374862154958685,mean_abs_shap,133
-target_aqi_72h,random_forest,ozone,ozone,0.008312537769413271,mean_abs_shap,134
-target_aqi_72h,random_forest,temperature_2m_lag_24h,Temperature lag 24h,0.007919179970770173,mean_abs_shap,135
-target_aqi_72h,random_forest,wind_direction_10m_lag_1h,Wind direction lag 1h,0.007907818221408828,mean_abs_shap,136
-target_aqi_72h,random_forest,wind_speed_10m_lag_6h,Wind speed lag 6h,0.007904140650303806,mean_abs_shap,137
-target_aqi_72h,random_forest,pm10_rolling_std_3h,PM10 rolling std 3h,0.007862823875391224,mean_abs_shap,138
-target_aqi_72h,random_forest,wind_speed_10m_rolling_std_6h,Wind speed rolling std 6h,0.007859450236655335,mean_abs_shap,139
-target_aqi_72h,random_forest,nitrogen_dioxide_lag_12h,NO2 lag 12h,0.00784579698215799,mean_abs_shap,140
-target_aqi_72h,random_forest,nitrogen_dioxide_lag_72h,NO2 lag 72h,0.007678768584687039,mean_abs_shap,141
-target_aqi_72h,random_forest,wind_speed_10m_lag_12h,Wind speed lag 12h,0.007509314203652141,mean_abs_shap,142
-target_aqi_72h,random_forest,ozone_lag_48h,ozone lag 48h,0.007503559678441914,mean_abs_shap,143
-target_aqi_72h,random_forest,pm2_5_rolling_std_6h,PM2.5 rolling std 6h,0.007337230831911409,mean_abs_shap,144
-target_aqi_72h,random_forest,carbon_monoxide_lag_72h,CO lag 72h,0.007033754329852927,mean_abs_shap,145
-target_aqi_72h,random_forest,pm10_rolling_std_6h,PM10 rolling std 6h,0.007021052304647496,mean_abs_shap,146
-target_aqi_72h,random_forest,temperature_2m_lag_72h,Temperature lag 72h,0.0069239007371417255,mean_abs_shap,147
-target_aqi_72h,random_forest,pm10_change_1h,PM10 change 1h,0.006912514382756458,mean_abs_shap,148
-target_aqi_72h,random_forest,wind_direction_10m,Wind direction,0.006871397501452104,mean_abs_shap,149
-target_aqi_72h,random_forest,cloud_cover_lag_6h,Cloud cover lag 6h,0.006690889399337357,mean_abs_shap,150
-target_aqi_72h,random_forest,wind_speed_10m,Wind speed,0.006358826354120367,mean_abs_shap,151
-target_aqi_72h,random_forest,wind_speed_10m_rolling_mean_3h,Wind speed rolling mean 3h,0.006251196943457396,mean_abs_shap,152
-target_aqi_72h,random_forest,carbon_monoxide_lag_3h,CO lag 3h,0.006082648578411329,mean_abs_shap,153
-target_aqi_72h,random_forest,wind_speed_10m_lag_1h,Wind speed lag 1h,0.0058612076784404915,mean_abs_shap,154
-target_aqi_72h,random_forest,nitrogen_dioxide_lag_24h,NO2 lag 24h,0.005617692540623214,mean_abs_shap,155
-target_aqi_72h,random_forest,ozone_lag_24h,ozone lag 24h,0.0055337543163237815,mean_abs_shap,156
-target_aqi_72h,random_forest,ozone_lag_1h,ozone lag 1h,0.005483030331551065,mean_abs_shap,157
-target_aqi_72h,random_forest,carbon_monoxide_lag_48h,CO lag 48h,0.005475232029789748,mean_abs_shap,158
-target_aqi_72h,random_forest,carbon_monoxide,CO,0.005413881242764707,mean_abs_shap,159
-target_aqi_72h,random_forest,carbon_monoxide_lag_24h,CO lag 24h,0.0051358102511059435,mean_abs_shap,160
-target_aqi_72h,random_forest,wind_speed_10m_lag_72h,Wind speed lag 72h,0.005118105784187455,mean_abs_shap,161
-target_aqi_72h,random_forest,relative_humidity_2m_lag_1h,Humidity lag 1h,0.00511106685740298,mean_abs_shap,162
-target_aqi_72h,random_forest,cloud_cover_lag_24h,Cloud cover lag 24h,0.005035078397748268,mean_abs_shap,163
-target_aqi_72h,random_forest,temperature_2m_lag_1h,Temperature lag 1h,0.0049465257997480545,mean_abs_shap,164
-target_aqi_72h,random_forest,temperature_2m_lag_3h,Temperature lag 3h,0.00483678901250469,mean_abs_shap,165
-target_aqi_72h,random_forest,nitrogen_dioxide_lag_1h,NO2 lag 1h,0.00460985926867826,mean_abs_shap,166
-target_aqi_72h,random_forest,temperature_2m_rolling_mean_3h,Temperature rolling mean 3h,0.0042127730768012515,mean_abs_shap,167
-target_aqi_72h,random_forest,carbon_monoxide_lag_1h,CO lag 1h,0.004146125176264705,mean_abs_shap,168
-target_aqi_72h,random_forest,pm2_5_change_1h,PM2.5 change 1h,0.004065034193473528,mean_abs_shap,169
-target_aqi_72h,random_forest,temperature_2m_rolling_std_6h,Temperature rolling std 6h,0.003956107889792902,mean_abs_shap,170
-target_aqi_72h,random_forest,wind_speed_10m_rolling_std_3h,Wind speed rolling std 3h,0.003317773871253702,mean_abs_shap,171
-target_aqi_72h,random_forest,nitrogen_dioxide,NO2,0.0032434376848910315,mean_abs_shap,172
-target_aqi_72h,random_forest,temperature_2m_rolling_std_3h,Temperature rolling std 3h,0.002846461723769179,mean_abs_shap,173
-target_aqi_72h,random_forest,precipitation_lag_72h,precipitation lag 72h,0.00010101119225387594,mean_abs_shap,174
-target_aqi_72h,random_forest,precipitation_lag_12h,precipitation lag 12h,2.094917438939949e-05,mean_abs_shap,175
-target_aqi_72h,random_forest,precipitation,precipitation,1.3065446350978665e-05,mean_abs_shap,176
-target_aqi_72h,random_forest,precipitation_lag_6h,precipitation lag 6h,1.2389563177445797e-05,mean_abs_shap,177
-target_aqi_72h,random_forest,precipitation_lag_24h,precipitation lag 24h,5.797603895305913e-06,mean_abs_shap,178
-target_aqi_72h,random_forest,precipitation_lag_48h,precipitation lag 48h,3.560542308244574e-06,mean_abs_shap,179
-target_aqi_72h,random_forest,precipitation_lag_1h,precipitation lag 1h,1.7898815703775106e-06,mean_abs_shap,180
-target_aqi_72h,random_forest,precipitation_lag_3h,precipitation lag 3h,1.7281428881152225e-06,mean_abs_shap,181
-target_aqi_72h,random_forest,latitude,latitude,0.0,mean_abs_shap,182
-target_aqi_72h,random_forest,longitude,longitude,0.0,mean_abs_shap,183
+target_aqi_24h,random_forest,pm2_5_rolling_mean_24h,PM2.5 rolling mean 24h,5.567395966029019,mean_abs_shap,1
+target_aqi_24h,random_forest,pm2_5_rolling_mean_12h,PM2.5 rolling mean 12h,4.589037452098857,mean_abs_shap,2
+target_aqi_24h,random_forest,us_aqi_rolling_std_48h,US AQI rolling std 48h,3.1402713807362774,mean_abs_shap,3
+target_aqi_24h,random_forest,day_of_month,Day of month,3.098807385706875,mean_abs_shap,4
+target_aqi_24h,random_forest,pm2_5_rolling_mean_48h,PM2.5 rolling mean 48h,2.5897010520083295,mean_abs_shap,5
+target_aqi_24h,random_forest,temperature_2m_rolling_mean_24h,Temperature rolling mean 24h,2.520788138402781,mean_abs_shap,6
+target_aqi_24h,random_forest,pm2_5,PM2.5,1.9473193249042366,mean_abs_shap,7
+target_aqi_24h,random_forest,us_aqi,US AQI,1.257748592707911,mean_abs_shap,8
+target_aqi_24h,random_forest,pm10,PM10,1.017537994479351,mean_abs_shap,9
+target_aqi_24h,random_forest,us_aqi_lag_48h,US AQI lag 48h,0.6584118598936799,mean_abs_shap,10
+target_aqi_24h,random_forest,temperature_2m_rolling_std_72h,Temperature rolling std 72h,0.630658502206057,mean_abs_shap,11
+target_aqi_24h,random_forest,wind_speed_10m_rolling_mean_72h,Wind speed rolling mean 72h,0.5001337564420124,mean_abs_shap,12
+target_aqi_24h,random_forest,pm10_rolling_mean_72h,PM10 rolling mean 72h,0.3926448760353097,mean_abs_shap,13
+target_aqi_24h,random_forest,pm2_5_rolling_std_72h,PM2.5 rolling std 72h,0.32337792272510446,mean_abs_shap,14
+target_aqi_24h,random_forest,us_aqi_rolling_mean_72h,US AQI rolling mean 72h,0.3202672907297898,mean_abs_shap,15
+target_aqi_24h,random_forest,wind_speed_10m_rolling_std_72h,Wind speed rolling std 72h,0.3194496483072334,mean_abs_shap,16
+target_aqi_24h,random_forest,pm2_5_rolling_std_48h,PM2.5 rolling std 48h,0.31478911719270175,mean_abs_shap,17
+target_aqi_24h,random_forest,us_aqi_rolling_mean_24h,US AQI rolling mean 24h,0.30979263298862697,mean_abs_shap,18
+target_aqi_24h,random_forest,pm2_5_rolling_mean_72h,PM2.5 rolling mean 72h,0.29613014529844073,mean_abs_shap,19
+target_aqi_24h,random_forest,pm10_rolling_std_72h,PM10 rolling std 72h,0.2728267394276161,mean_abs_shap,20
+target_aqi_24h,random_forest,day_of_week,Day of week,0.26608822620005124,mean_abs_shap,21
+target_aqi_24h,random_forest,temperature_2m_rolling_mean_72h,Temperature rolling mean 72h,0.2651245517105027,mean_abs_shap,22
+target_aqi_24h,random_forest,us_aqi_lag_72h,US AQI lag 72h,0.22885720347803645,mean_abs_shap,23
+target_aqi_24h,random_forest,us_aqi_rolling_std_72h,US AQI rolling std 72h,0.2168156483360004,mean_abs_shap,24
+target_aqi_24h,random_forest,temperature_2m_rolling_mean_48h,Temperature rolling mean 48h,0.20543608019948345,mean_abs_shap,25
+target_aqi_24h,random_forest,temperature_2m_rolling_std_48h,Temperature rolling std 48h,0.20487148666070998,mean_abs_shap,26
+target_aqi_24h,random_forest,relative_humidity_2m_lag_6h,Humidity lag 6h,0.1916723694286396,mean_abs_shap,27
+target_aqi_24h,random_forest,pm2_5_rolling_std_24h,PM2.5 rolling std 24h,0.16913072233316334,mean_abs_shap,28
+target_aqi_24h,random_forest,temperature_2m_rolling_std_24h,Temperature rolling std 24h,0.16306657483135445,mean_abs_shap,29
+target_aqi_24h,random_forest,pm10_rolling_std_24h,PM10 rolling std 24h,0.162086622226041,mean_abs_shap,30
+target_aqi_24h,random_forest,wind_speed_10m_rolling_std_48h,Wind speed rolling std 48h,0.16015217276654597,mean_abs_shap,31
+target_aqi_24h,random_forest,wind_speed_10m_rolling_std_12h,Wind speed rolling std 12h,0.13699261802508164,mean_abs_shap,32
+target_aqi_24h,random_forest,pm10_lag_1h,PM10 lag 1h,0.13456146383488454,mean_abs_shap,33
+target_aqi_24h,random_forest,sulphur_dioxide,SO2,0.12963470623015022,mean_abs_shap,34
+target_aqi_24h,random_forest,relative_humidity_2m_lag_3h,Humidity lag 3h,0.11637440073614076,mean_abs_shap,35
+target_aqi_24h,random_forest,pm10_rolling_std_48h,PM10 rolling std 48h,0.11192495558538548,mean_abs_shap,36
+target_aqi_24h,random_forest,us_aqi_rolling_mean_48h,US AQI rolling mean 48h,0.10930855269964382,mean_abs_shap,37
+target_aqi_24h,random_forest,relative_humidity_2m_lag_1h,Humidity lag 1h,0.10808686079379243,mean_abs_shap,38
+target_aqi_24h,random_forest,pm10_rolling_mean_48h,PM10 rolling mean 48h,0.10596168587007983,mean_abs_shap,39
+target_aqi_24h,random_forest,pressure_msl_lag_3h,Pressure lag 3h,0.08295529582079068,mean_abs_shap,40
+target_aqi_24h,random_forest,pressure_msl_lag_6h,Pressure lag 6h,0.07483226662244097,mean_abs_shap,41
+target_aqi_24h,random_forest,sulphur_dioxide_lag_1h,SO2 lag 1h,0.07373786995449225,mean_abs_shap,42
+target_aqi_24h,random_forest,pm10_rolling_mean_3h,PM10 rolling mean 3h,0.0729792319073394,mean_abs_shap,43
+target_aqi_24h,random_forest,wind_speed_10m_rolling_mean_24h,Wind speed rolling mean 24h,0.07210479433501914,mean_abs_shap,44
+target_aqi_24h,random_forest,ozone_lag_12h,ozone lag 12h,0.07132697340528382,mean_abs_shap,45
+target_aqi_24h,random_forest,pm2_5_lag_1h,PM2.5 lag 1h,0.06957489208774688,mean_abs_shap,46
+target_aqi_24h,random_forest,temperature_2m_lag_6h,Temperature lag 6h,0.06678846714298825,mean_abs_shap,47
+target_aqi_24h,random_forest,us_aqi_rolling_mean_6h,US AQI rolling mean 6h,0.0660131922423239,mean_abs_shap,48
+target_aqi_24h,random_forest,ozone_lag_6h,ozone lag 6h,0.06370880925659425,mean_abs_shap,49
+target_aqi_24h,random_forest,us_aqi_lag_24h,US AQI lag 24h,0.06289893941071031,mean_abs_shap,50
+target_aqi_24h,random_forest,pm10_lag_72h,PM10 lag 72h,0.06253615775430331,mean_abs_shap,51
+target_aqi_24h,random_forest,aqi_change_24h,AQI change 24h,0.060786660697100765,mean_abs_shap,52
+target_aqi_24h,random_forest,us_aqi_rolling_mean_12h,US AQI rolling mean 12h,0.05903303065739882,mean_abs_shap,53
+target_aqi_24h,random_forest,sulphur_dioxide_lag_6h,SO2 lag 6h,0.057683328430306546,mean_abs_shap,54
+target_aqi_24h,random_forest,pressure_msl_lag_1h,Pressure lag 1h,0.055679049506938444,mean_abs_shap,55
+target_aqi_24h,random_forest,pm2_5_rolling_std_12h,PM2.5 rolling std 12h,0.05462513591953492,mean_abs_shap,56
+target_aqi_24h,random_forest,pm2_5_lag_48h,PM2.5 lag 48h,0.054076854342890106,mean_abs_shap,57
+target_aqi_24h,random_forest,relative_humidity_2m,Humidity,0.05169186713481068,mean_abs_shap,58
+target_aqi_24h,random_forest,wind_speed_10m_rolling_mean_6h,Wind speed rolling mean 6h,0.05035071517926413,mean_abs_shap,59
+target_aqi_24h,random_forest,wind_speed_10m_rolling_std_24h,Wind speed rolling std 24h,0.04993166156497211,mean_abs_shap,60
+target_aqi_24h,random_forest,pm10_lag_48h,PM10 lag 48h,0.048449448196953536,mean_abs_shap,61
+target_aqi_24h,random_forest,relative_humidity_2m_lag_24h,Humidity lag 24h,0.04564398282883349,mean_abs_shap,62
+target_aqi_24h,random_forest,pm10_rolling_std_12h,PM10 rolling std 12h,0.044139110156601505,mean_abs_shap,63
+target_aqi_24h,random_forest,pm10_rolling_mean_24h,PM10 rolling mean 24h,0.04179545022711809,mean_abs_shap,64
+target_aqi_24h,random_forest,us_aqi_rolling_std_24h,US AQI rolling std 24h,0.039663091061075885,mean_abs_shap,65
+target_aqi_24h,random_forest,wind_speed_10m_rolling_mean_3h,Wind speed rolling mean 3h,0.03961468650948039,mean_abs_shap,66
+target_aqi_24h,random_forest,us_aqi_rolling_mean_3h,US AQI rolling mean 3h,0.03677433386036798,mean_abs_shap,67
+target_aqi_24h,random_forest,cloud_cover_lag_3h,Cloud cover lag 3h,0.03636411740641677,mean_abs_shap,68
+target_aqi_24h,random_forest,wind_speed_10m_rolling_mean_12h,Wind speed rolling mean 12h,0.03584250925605193,mean_abs_shap,69
+target_aqi_24h,random_forest,cloud_cover_lag_24h,Cloud cover lag 24h,0.035301969074553,mean_abs_shap,70
+target_aqi_24h,random_forest,temperature_2m_lag_12h,Temperature lag 12h,0.03370338700025704,mean_abs_shap,71
+target_aqi_24h,random_forest,temperature_2m_rolling_mean_6h,Temperature rolling mean 6h,0.03275765616283084,mean_abs_shap,72
+target_aqi_24h,random_forest,pressure_msl,Pressure,0.03244016172551446,mean_abs_shap,73
+target_aqi_24h,random_forest,sulphur_dioxide_lag_3h,SO2 lag 3h,0.031271288785062,mean_abs_shap,74
+target_aqi_24h,random_forest,us_aqi_lag_12h,US AQI lag 12h,0.03093420800211905,mean_abs_shap,75
+target_aqi_24h,random_forest,pm10_lag_24h,PM10 lag 24h,0.030436775490750804,mean_abs_shap,76
+target_aqi_24h,random_forest,us_aqi_rolling_std_12h,US AQI rolling std 12h,0.03003833115727515,mean_abs_shap,77
+target_aqi_24h,random_forest,wind_direction_10m_lag_12h,Wind direction lag 12h,0.02986252508459114,mean_abs_shap,78
+target_aqi_24h,random_forest,nitrogen_dioxide_lag_6h,NO2 lag 6h,0.029749192067507778,mean_abs_shap,79
+target_aqi_24h,random_forest,wind_speed_10m_rolling_mean_48h,Wind speed rolling mean 48h,0.02927191523805487,mean_abs_shap,80
+target_aqi_24h,random_forest,wind_speed_10m_rolling_std_6h,Wind speed rolling std 6h,0.029121929875743975,mean_abs_shap,81
+target_aqi_24h,random_forest,aqi_change_1h,AQI change 1h,0.02903281130480505,mean_abs_shap,82
+target_aqi_24h,random_forest,cloud_cover_lag_12h,Cloud cover lag 12h,0.02691324872854036,mean_abs_shap,83
+target_aqi_24h,random_forest,us_aqi_lag_6h,US AQI lag 6h,0.02572056112823295,mean_abs_shap,84
+target_aqi_24h,random_forest,us_aqi_rolling_std_6h,US AQI rolling std 6h,0.025023094302388322,mean_abs_shap,85
+target_aqi_24h,random_forest,us_aqi_lag_3h,US AQI lag 3h,0.024935736446436492,mean_abs_shap,86
+target_aqi_24h,random_forest,relative_humidity_2m_lag_48h,Humidity lag 48h,0.023886274646482925,mean_abs_shap,87
+target_aqi_24h,random_forest,pressure_msl_lag_72h,Pressure lag 72h,0.02378899966858508,mean_abs_shap,88
+target_aqi_24h,random_forest,temperature_2m_lag_48h,Temperature lag 48h,0.02363047010595212,mean_abs_shap,89
+target_aqi_24h,random_forest,temperature_2m_lag_24h,Temperature lag 24h,0.02345469368864999,mean_abs_shap,90
+target_aqi_24h,random_forest,us_aqi_lag_1h,US AQI lag 1h,0.023192621343125764,mean_abs_shap,91
+target_aqi_24h,random_forest,sulphur_dioxide_lag_48h,SO2 lag 48h,0.02286356746250228,mean_abs_shap,92
+target_aqi_24h,random_forest,wind_speed_10m,Wind speed,0.02226923976885868,mean_abs_shap,93
+target_aqi_24h,random_forest,relative_humidity_2m_lag_12h,Humidity lag 12h,0.020193513127462592,mean_abs_shap,94
+target_aqi_24h,random_forest,wind_direction_10m_lag_6h,Wind direction lag 6h,0.019162735616140864,mean_abs_shap,95
+target_aqi_24h,random_forest,month,month,0.0184268501316816,mean_abs_shap,96
+target_aqi_24h,random_forest,pm2_5_lag_24h,PM2.5 lag 24h,0.018327470023342035,mean_abs_shap,97
+target_aqi_24h,random_forest,pm10_rolling_mean_12h,PM10 rolling mean 12h,0.018321869113883334,mean_abs_shap,98
+target_aqi_24h,random_forest,pm10_rolling_mean_6h,PM10 rolling mean 6h,0.01769100347585111,mean_abs_shap,99
+target_aqi_24h,random_forest,wind_direction_10m_lag_3h,Wind direction lag 3h,0.01763511668498798,mean_abs_shap,100
+target_aqi_24h,random_forest,wind_direction_10m_lag_24h,Wind direction lag 24h,0.017623938712724316,mean_abs_shap,101
+target_aqi_24h,random_forest,pm2_5_lag_12h,PM2.5 lag 12h,0.016679826649159242,mean_abs_shap,102
+target_aqi_24h,random_forest,carbon_monoxide_lag_12h,CO lag 12h,0.01629306464237455,mean_abs_shap,103
+target_aqi_24h,random_forest,pressure_msl_lag_24h,Pressure lag 24h,0.015691521907872003,mean_abs_shap,104
+target_aqi_24h,random_forest,pressure_msl_lag_12h,Pressure lag 12h,0.015573153976392461,mean_abs_shap,105
+target_aqi_24h,random_forest,temperature_2m_rolling_mean_12h,Temperature rolling mean 12h,0.014807738759843956,mean_abs_shap,106
+target_aqi_24h,random_forest,temperature_2m_rolling_mean_3h,Temperature rolling mean 3h,0.014332076375317672,mean_abs_shap,107
+target_aqi_24h,random_forest,cloud_cover,Cloud cover,0.013876065871347348,mean_abs_shap,108
+target_aqi_24h,random_forest,relative_humidity_2m_lag_72h,Humidity lag 72h,0.01366231431190523,mean_abs_shap,109
+target_aqi_24h,random_forest,pm2_5_change_1h,PM2.5 change 1h,0.013501925559552184,mean_abs_shap,110
+target_aqi_24h,random_forest,wind_speed_10m_lag_3h,Wind speed lag 3h,0.013304281760299233,mean_abs_shap,111
+target_aqi_24h,random_forest,pm10_lag_12h,PM10 lag 12h,0.013228850323960501,mean_abs_shap,112
+target_aqi_24h,random_forest,pm10_lag_6h,PM10 lag 6h,0.013228766612909096,mean_abs_shap,113
+target_aqi_24h,random_forest,wind_direction_10m,Wind direction,0.013091798091290288,mean_abs_shap,114
+target_aqi_24h,random_forest,wind_direction_10m_lag_48h,Wind direction lag 48h,0.012839601743124167,mean_abs_shap,115
+target_aqi_24h,random_forest,pm2_5_rolling_mean_3h,PM2.5 rolling mean 3h,0.01272788418996992,mean_abs_shap,116
+target_aqi_24h,random_forest,carbon_monoxide_lag_3h,CO lag 3h,0.012393134259500813,mean_abs_shap,117
+target_aqi_24h,random_forest,sulphur_dioxide_lag_12h,SO2 lag 12h,0.012158826459437529,mean_abs_shap,118
+target_aqi_24h,random_forest,temperature_2m_lag_72h,Temperature lag 72h,0.012020978765784847,mean_abs_shap,119
+target_aqi_24h,random_forest,sulphur_dioxide_lag_24h,SO2 lag 24h,0.011530011567358696,mean_abs_shap,120
+target_aqi_24h,random_forest,wind_direction_10m_lag_72h,Wind direction lag 72h,0.011090667529297887,mean_abs_shap,121
+target_aqi_24h,random_forest,cloud_cover_lag_6h,Cloud cover lag 6h,0.010881123679756225,mean_abs_shap,122
+target_aqi_24h,random_forest,sulphur_dioxide_lag_72h,SO2 lag 72h,0.010714649506139175,mean_abs_shap,123
+target_aqi_24h,random_forest,wind_speed_10m_lag_72h,Wind speed lag 72h,0.010656296601315566,mean_abs_shap,124
+target_aqi_24h,random_forest,cloud_cover_lag_1h,Cloud cover lag 1h,0.010511310181780156,mean_abs_shap,125
+target_aqi_24h,random_forest,ozone_lag_3h,ozone lag 3h,0.01029589425676746,mean_abs_shap,126
+target_aqi_24h,random_forest,pm10_change_1h,PM10 change 1h,0.010236788829523683,mean_abs_shap,127
+target_aqi_24h,random_forest,ozone_lag_48h,ozone lag 48h,0.010177736916802859,mean_abs_shap,128
+target_aqi_24h,random_forest,carbon_monoxide_lag_72h,CO lag 72h,0.010116294835775303,mean_abs_shap,129
+target_aqi_24h,random_forest,pm2_5_rolling_mean_6h,PM2.5 rolling mean 6h,0.009805268855956346,mean_abs_shap,130
+target_aqi_24h,random_forest,wind_direction_10m_lag_1h,Wind direction lag 1h,0.009556152011291081,mean_abs_shap,131
+target_aqi_24h,random_forest,temperature_2m_lag_3h,Temperature lag 3h,0.009421515557692332,mean_abs_shap,132
+target_aqi_24h,random_forest,temperature_2m_rolling_std_12h,Temperature rolling std 12h,0.009295460229867396,mean_abs_shap,133
+target_aqi_24h,random_forest,wind_speed_10m_lag_1h,Wind speed lag 1h,0.009281099232851727,mean_abs_shap,134
+target_aqi_24h,random_forest,temperature_2m,Temperature,0.009265390803605127,mean_abs_shap,135
+target_aqi_24h,random_forest,pm2_5_lag_3h,PM2.5 lag 3h,0.008688233568150433,mean_abs_shap,136
+target_aqi_24h,random_forest,pressure_msl_lag_48h,Pressure lag 48h,0.00852074690821135,mean_abs_shap,137
+target_aqi_24h,random_forest,nitrogen_dioxide_lag_24h,NO2 lag 24h,0.008444395611987938,mean_abs_shap,138
+target_aqi_24h,random_forest,pm2_5_lag_72h,PM2.5 lag 72h,0.008362754443818038,mean_abs_shap,139
+target_aqi_24h,random_forest,carbon_monoxide,CO,0.008246846801036089,mean_abs_shap,140
+target_aqi_24h,random_forest,nitrogen_dioxide_lag_12h,NO2 lag 12h,0.00789910335322133,mean_abs_shap,141
+target_aqi_24h,random_forest,temperature_2m_lag_1h,Temperature lag 1h,0.007819396414084684,mean_abs_shap,142
+target_aqi_24h,random_forest,pm10_lag_3h,PM10 lag 3h,0.007761829851114937,mean_abs_shap,143
+target_aqi_24h,random_forest,ozone_lag_24h,ozone lag 24h,0.007716556194943924,mean_abs_shap,144
+target_aqi_24h,random_forest,nitrogen_dioxide_lag_72h,NO2 lag 72h,0.007493255229720741,mean_abs_shap,145
+target_aqi_24h,random_forest,pm10_rolling_std_6h,PM10 rolling std 6h,0.007398779552438682,mean_abs_shap,146
+target_aqi_24h,random_forest,pm2_5_rolling_std_6h,PM2.5 rolling std 6h,0.007197571024273354,mean_abs_shap,147
+target_aqi_24h,random_forest,is_weekend,is weekend,0.007159890477386411,mean_abs_shap,148
+target_aqi_24h,random_forest,ozone_lag_1h,ozone lag 1h,0.0071433874421531545,mean_abs_shap,149
+target_aqi_24h,random_forest,carbon_monoxide_lag_6h,CO lag 6h,0.007055155801935176,mean_abs_shap,150
+target_aqi_24h,random_forest,hour,hour,0.006726847633992295,mean_abs_shap,151
+target_aqi_24h,random_forest,wind_speed_10m_lag_6h,Wind speed lag 6h,0.006497541545768108,mean_abs_shap,152
+target_aqi_24h,random_forest,cloud_cover_lag_48h,Cloud cover lag 48h,0.006355139842006808,mean_abs_shap,153
+target_aqi_24h,random_forest,nitrogen_dioxide_lag_48h,NO2 lag 48h,0.006339326179666777,mean_abs_shap,154
+target_aqi_24h,random_forest,wind_speed_10m_lag_12h,Wind speed lag 12h,0.005907133734915354,mean_abs_shap,155
+target_aqi_24h,random_forest,wind_speed_10m_lag_24h,Wind speed lag 24h,0.005814233572264398,mean_abs_shap,156
+target_aqi_24h,random_forest,cloud_cover_lag_72h,Cloud cover lag 72h,0.005453972229635103,mean_abs_shap,157
+target_aqi_24h,random_forest,nitrogen_dioxide,NO2,0.005438379725975302,mean_abs_shap,158
+target_aqi_24h,random_forest,wind_speed_10m_lag_48h,Wind speed lag 48h,0.005399006468527505,mean_abs_shap,159
+target_aqi_24h,random_forest,carbon_monoxide_lag_1h,CO lag 1h,0.005397856204787653,mean_abs_shap,160
+target_aqi_24h,random_forest,pm2_5_lag_6h,PM2.5 lag 6h,0.005095464442309913,mean_abs_shap,161
+target_aqi_24h,random_forest,ozone,ozone,0.004991096401071665,mean_abs_shap,162
+target_aqi_24h,random_forest,temperature_2m_rolling_std_3h,Temperature rolling std 3h,0.004931320519578907,mean_abs_shap,163
+target_aqi_24h,random_forest,nitrogen_dioxide_lag_3h,NO2 lag 3h,0.004859535769991127,mean_abs_shap,164
+target_aqi_24h,random_forest,carbon_monoxide_lag_48h,CO lag 48h,0.004683629600404626,mean_abs_shap,165
+target_aqi_24h,random_forest,carbon_monoxide_lag_24h,CO lag 24h,0.0044287674698009795,mean_abs_shap,166
+target_aqi_24h,random_forest,pm2_5_rolling_std_3h,PM2.5 rolling std 3h,0.004377727418453162,mean_abs_shap,167
+target_aqi_24h,random_forest,nitrogen_dioxide_lag_1h,NO2 lag 1h,0.00411443564130527,mean_abs_shap,168
+target_aqi_24h,random_forest,ozone_lag_72h,ozone lag 72h,0.004107652448818061,mean_abs_shap,169
+target_aqi_24h,random_forest,pm10_rolling_std_3h,PM10 rolling std 3h,0.003907705039527117,mean_abs_shap,170
+target_aqi_24h,random_forest,us_aqi_rolling_std_3h,US AQI rolling std 3h,0.0038486671752040696,mean_abs_shap,171
+target_aqi_24h,random_forest,temperature_2m_rolling_std_6h,Temperature rolling std 6h,0.00370764078374704,mean_abs_shap,172
+target_aqi_24h,random_forest,wind_speed_10m_rolling_std_3h,Wind speed rolling std 3h,0.00361049950858247,mean_abs_shap,173
+target_aqi_24h,random_forest,precipitation,precipitation,0.00042737086670258714,mean_abs_shap,174
+target_aqi_24h,random_forest,precipitation_lag_48h,precipitation lag 48h,7.408800983021508e-05,mean_abs_shap,175
+target_aqi_24h,random_forest,precipitation_lag_72h,precipitation lag 72h,8.732361141204729e-06,mean_abs_shap,176
+target_aqi_24h,random_forest,precipitation_lag_1h,precipitation lag 1h,4.743425846799999e-06,mean_abs_shap,177
+target_aqi_24h,random_forest,precipitation_lag_6h,precipitation lag 6h,4.55170632552877e-06,mean_abs_shap,178
+target_aqi_24h,random_forest,precipitation_lag_12h,precipitation lag 12h,2.178360033347346e-06,mean_abs_shap,179
+target_aqi_24h,random_forest,precipitation_lag_3h,precipitation lag 3h,2.0235294665447596e-06,mean_abs_shap,180
+target_aqi_24h,random_forest,latitude,latitude,0.0,mean_abs_shap,181
+target_aqi_24h,random_forest,longitude,longitude,0.0,mean_abs_shap,182
+target_aqi_24h,random_forest,precipitation_lag_24h,precipitation lag 24h,0.0,mean_abs_shap,183
+target_aqi_48h,random_forest,us_aqi_rolling_mean_72h,US AQI rolling mean 72h,6.86598727063723,mean_abs_shap,1
+target_aqi_48h,random_forest,pm2_5_rolling_mean_12h,PM2.5 rolling mean 12h,4.710996425190893,mean_abs_shap,2
+target_aqi_48h,random_forest,day_of_month,Day of month,4.073210204772376,mean_abs_shap,3
+target_aqi_48h,random_forest,pm2_5_rolling_mean_24h,PM2.5 rolling mean 24h,3.362879023149406,mean_abs_shap,4
+target_aqi_48h,random_forest,temperature_2m_rolling_mean_48h,Temperature rolling mean 48h,2.4350643403269174,mean_abs_shap,5
+target_aqi_48h,random_forest,wind_speed_10m_rolling_mean_72h,Wind speed rolling mean 72h,1.6214720681735393,mean_abs_shap,6
+target_aqi_48h,random_forest,us_aqi,US AQI,1.1039919745619018,mean_abs_shap,7
+target_aqi_48h,random_forest,temperature_2m_rolling_mean_24h,Temperature rolling mean 24h,0.9256016778520161,mean_abs_shap,8
+target_aqi_48h,random_forest,us_aqi_rolling_std_48h,US AQI rolling std 48h,0.741539287727492,mean_abs_shap,9
+target_aqi_48h,random_forest,temperature_2m_rolling_mean_72h,Temperature rolling mean 72h,0.7116095141263363,mean_abs_shap,10
+target_aqi_48h,random_forest,pm10_rolling_mean_48h,PM10 rolling mean 48h,0.6281872698549663,mean_abs_shap,11
+target_aqi_48h,random_forest,wind_speed_10m_rolling_std_72h,Wind speed rolling std 72h,0.6064498897091618,mean_abs_shap,12
+target_aqi_48h,random_forest,pm10_rolling_std_72h,PM10 rolling std 72h,0.4596765865618074,mean_abs_shap,13
+target_aqi_48h,random_forest,pm10_rolling_mean_72h,PM10 rolling mean 72h,0.4059609242162891,mean_abs_shap,14
+target_aqi_48h,random_forest,pm10_rolling_std_48h,PM10 rolling std 48h,0.40225111861936813,mean_abs_shap,15
+target_aqi_48h,random_forest,pm2_5_rolling_std_72h,PM2.5 rolling std 72h,0.36242483001807246,mean_abs_shap,16
+target_aqi_48h,random_forest,temperature_2m_rolling_std_24h,Temperature rolling std 24h,0.35651145198132184,mean_abs_shap,17
+target_aqi_48h,random_forest,month,month,0.35414474128996254,mean_abs_shap,18
+target_aqi_48h,random_forest,day_of_week,Day of week,0.2586481765405008,mean_abs_shap,19
+target_aqi_48h,random_forest,pm2_5_rolling_mean_72h,PM2.5 rolling mean 72h,0.25478296557460633,mean_abs_shap,20
+target_aqi_48h,random_forest,wind_speed_10m_rolling_mean_48h,Wind speed rolling mean 48h,0.24790029491118432,mean_abs_shap,21
+target_aqi_48h,random_forest,us_aqi_lag_48h,US AQI lag 48h,0.22322701370070902,mean_abs_shap,22
+target_aqi_48h,random_forest,temperature_2m_rolling_std_48h,Temperature rolling std 48h,0.21944783407085808,mean_abs_shap,23
+target_aqi_48h,random_forest,us_aqi_rolling_mean_48h,US AQI rolling mean 48h,0.1992016457444121,mean_abs_shap,24
+target_aqi_48h,random_forest,wind_speed_10m_rolling_mean_24h,Wind speed rolling mean 24h,0.19383145290922796,mean_abs_shap,25
+target_aqi_48h,random_forest,pm2_5_rolling_std_48h,PM2.5 rolling std 48h,0.1910320508489754,mean_abs_shap,26
+target_aqi_48h,random_forest,us_aqi_lag_72h,US AQI lag 72h,0.18391084555318166,mean_abs_shap,27
+target_aqi_48h,random_forest,temperature_2m_rolling_std_72h,Temperature rolling std 72h,0.15107967094025387,mean_abs_shap,28
+target_aqi_48h,random_forest,us_aqi_rolling_mean_12h,US AQI rolling mean 12h,0.14950977029986462,mean_abs_shap,29
+target_aqi_48h,random_forest,pm2_5_rolling_std_24h,PM2.5 rolling std 24h,0.12737308455030866,mean_abs_shap,30
+target_aqi_48h,random_forest,pm10_rolling_mean_24h,PM10 rolling mean 24h,0.1258820502819358,mean_abs_shap,31
+target_aqi_48h,random_forest,pm2_5_rolling_std_12h,PM2.5 rolling std 12h,0.12103742089095461,mean_abs_shap,32
+target_aqi_48h,random_forest,us_aqi_lag_12h,US AQI lag 12h,0.10918694058717622,mean_abs_shap,33
+target_aqi_48h,random_forest,wind_speed_10m_rolling_std_48h,Wind speed rolling std 48h,0.10342638540317493,mean_abs_shap,34
+target_aqi_48h,random_forest,pm10_lag_48h,PM10 lag 48h,0.09945568867581839,mean_abs_shap,35
+target_aqi_48h,random_forest,relative_humidity_2m_lag_6h,Humidity lag 6h,0.09239112897191715,mean_abs_shap,36
+target_aqi_48h,random_forest,cloud_cover_lag_3h,Cloud cover lag 3h,0.09064759946944206,mean_abs_shap,37
+target_aqi_48h,random_forest,us_aqi_rolling_std_24h,US AQI rolling std 24h,0.0892176172972169,mean_abs_shap,38
+target_aqi_48h,random_forest,us_aqi_rolling_mean_24h,US AQI rolling mean 24h,0.08680676401261966,mean_abs_shap,39
+target_aqi_48h,random_forest,pm10_rolling_std_24h,PM10 rolling std 24h,0.08315842769927552,mean_abs_shap,40
+target_aqi_48h,random_forest,us_aqi_rolling_std_12h,US AQI rolling std 12h,0.08287091266070203,mean_abs_shap,41
+target_aqi_48h,random_forest,pm10_lag_72h,PM10 lag 72h,0.08240101691516365,mean_abs_shap,42
+target_aqi_48h,random_forest,wind_speed_10m_rolling_std_24h,Wind speed rolling std 24h,0.0822215347504135,mean_abs_shap,43
+target_aqi_48h,random_forest,relative_humidity_2m_lag_1h,Humidity lag 1h,0.0822200859796843,mean_abs_shap,44
+target_aqi_48h,random_forest,nitrogen_dioxide_lag_6h,NO2 lag 6h,0.08137539574257645,mean_abs_shap,45
+target_aqi_48h,random_forest,is_weekend,is weekend,0.07172888397108919,mean_abs_shap,46
+target_aqi_48h,random_forest,pm10_lag_24h,PM10 lag 24h,0.07110853542474904,mean_abs_shap,47
+target_aqi_48h,random_forest,us_aqi_lag_24h,US AQI lag 24h,0.0661302132238593,mean_abs_shap,48
+target_aqi_48h,random_forest,ozone_lag_6h,ozone lag 6h,0.06239539393768408,mean_abs_shap,49
+target_aqi_48h,random_forest,pressure_msl_lag_3h,Pressure lag 3h,0.059856435877431315,mean_abs_shap,50
+target_aqi_48h,random_forest,sulphur_dioxide_lag_48h,SO2 lag 48h,0.05699444639281542,mean_abs_shap,51
+target_aqi_48h,random_forest,pm2_5_lag_24h,PM2.5 lag 24h,0.056278585114069274,mean_abs_shap,52
+target_aqi_48h,random_forest,wind_direction_10m_lag_6h,Wind direction lag 6h,0.050398644314778696,mean_abs_shap,53
+target_aqi_48h,random_forest,aqi_change_1h,AQI change 1h,0.049027650314405466,mean_abs_shap,54
+target_aqi_48h,random_forest,pressure_msl_lag_1h,Pressure lag 1h,0.04884183722330793,mean_abs_shap,55
+target_aqi_48h,random_forest,wind_speed_10m_rolling_mean_6h,Wind speed rolling mean 6h,0.0462256604294047,mean_abs_shap,56
+target_aqi_48h,random_forest,temperature_2m_lag_6h,Temperature lag 6h,0.04515323808344698,mean_abs_shap,57
+target_aqi_48h,random_forest,relative_humidity_2m_lag_72h,Humidity lag 72h,0.04429562081238362,mean_abs_shap,58
+target_aqi_48h,random_forest,us_aqi_lag_1h,US AQI lag 1h,0.04417975278191193,mean_abs_shap,59
+target_aqi_48h,random_forest,us_aqi_rolling_std_72h,US AQI rolling std 72h,0.04415940805217041,mean_abs_shap,60
+target_aqi_48h,random_forest,pressure_msl_lag_6h,Pressure lag 6h,0.042274141190230305,mean_abs_shap,61
+target_aqi_48h,random_forest,temperature_2m_rolling_mean_6h,Temperature rolling mean 6h,0.04191366203954642,mean_abs_shap,62
+target_aqi_48h,random_forest,pm2_5_rolling_mean_6h,PM2.5 rolling mean 6h,0.04174886220037084,mean_abs_shap,63
+target_aqi_48h,random_forest,pm2_5_rolling_mean_48h,PM2.5 rolling mean 48h,0.04069685043641077,mean_abs_shap,64
+target_aqi_48h,random_forest,cloud_cover_lag_48h,Cloud cover lag 48h,0.039037492895838494,mean_abs_shap,65
+target_aqi_48h,random_forest,wind_direction_10m_lag_12h,Wind direction lag 12h,0.037748337966142645,mean_abs_shap,66
+target_aqi_48h,random_forest,wind_speed_10m_rolling_mean_12h,Wind speed rolling mean 12h,0.03749868601066041,mean_abs_shap,67
+target_aqi_48h,random_forest,aqi_change_24h,AQI change 24h,0.037418477732665364,mean_abs_shap,68
+target_aqi_48h,random_forest,pm10_rolling_mean_6h,PM10 rolling mean 6h,0.03631241777863739,mean_abs_shap,69
+target_aqi_48h,random_forest,pm10_rolling_mean_12h,PM10 rolling mean 12h,0.03456301512041181,mean_abs_shap,70
+target_aqi_48h,random_forest,relative_humidity_2m_lag_3h,Humidity lag 3h,0.03335073875196636,mean_abs_shap,71
+target_aqi_48h,random_forest,us_aqi_lag_6h,US AQI lag 6h,0.03201789376589938,mean_abs_shap,72
+target_aqi_48h,random_forest,temperature_2m_lag_12h,Temperature lag 12h,0.031077600109590417,mean_abs_shap,73
+target_aqi_48h,random_forest,wind_direction_10m_lag_3h,Wind direction lag 3h,0.028572024747042634,mean_abs_shap,74
+target_aqi_48h,random_forest,pm2_5_lag_12h,PM2.5 lag 12h,0.02801626498704889,mean_abs_shap,75
+target_aqi_48h,random_forest,sulphur_dioxide_lag_1h,SO2 lag 1h,0.02698400397494228,mean_abs_shap,76
+target_aqi_48h,random_forest,us_aqi_rolling_mean_3h,US AQI rolling mean 3h,0.02594824368732804,mean_abs_shap,77
+target_aqi_48h,random_forest,wind_direction_10m,Wind direction,0.025082505821632455,mean_abs_shap,78
+target_aqi_48h,random_forest,nitrogen_dioxide_lag_48h,NO2 lag 48h,0.023646855298042436,mean_abs_shap,79
+target_aqi_48h,random_forest,wind_speed_10m_lag_72h,Wind speed lag 72h,0.023076737948089666,mean_abs_shap,80
+target_aqi_48h,random_forest,sulphur_dioxide,SO2,0.02294017714736295,mean_abs_shap,81
+target_aqi_48h,random_forest,pressure_msl_lag_48h,Pressure lag 48h,0.021608238854885116,mean_abs_shap,82
+target_aqi_48h,random_forest,wind_direction_10m_lag_72h,Wind direction lag 72h,0.021443137851100247,mean_abs_shap,83
+target_aqi_48h,random_forest,us_aqi_rolling_std_6h,US AQI rolling std 6h,0.02087587177636387,mean_abs_shap,84
+target_aqi_48h,random_forest,carbon_monoxide_lag_12h,CO lag 12h,0.02087182799307172,mean_abs_shap,85
+target_aqi_48h,random_forest,wind_speed_10m_rolling_std_12h,Wind speed rolling std 12h,0.02001811287851189,mean_abs_shap,86
+target_aqi_48h,random_forest,cloud_cover,Cloud cover,0.019504064948426336,mean_abs_shap,87
+target_aqi_48h,random_forest,wind_direction_10m_lag_24h,Wind direction lag 24h,0.019473848526418303,mean_abs_shap,88
+target_aqi_48h,random_forest,cloud_cover_lag_6h,Cloud cover lag 6h,0.0194529041718776,mean_abs_shap,89
+target_aqi_48h,random_forest,relative_humidity_2m_lag_12h,Humidity lag 12h,0.0183413907534797,mean_abs_shap,90
+target_aqi_48h,random_forest,us_aqi_lag_3h,US AQI lag 3h,0.01823619074926165,mean_abs_shap,91
+target_aqi_48h,random_forest,cloud_cover_lag_72h,Cloud cover lag 72h,0.01816308225632813,mean_abs_shap,92
+target_aqi_48h,random_forest,temperature_2m_lag_24h,Temperature lag 24h,0.018042472954975,mean_abs_shap,93
+target_aqi_48h,random_forest,us_aqi_rolling_mean_6h,US AQI rolling mean 6h,0.01763571241555178,mean_abs_shap,94
+target_aqi_48h,random_forest,wind_speed_10m_rolling_mean_3h,Wind speed rolling mean 3h,0.01750619592762616,mean_abs_shap,95
+target_aqi_48h,random_forest,pm10_rolling_mean_3h,PM10 rolling mean 3h,0.017425327280487145,mean_abs_shap,96
+target_aqi_48h,random_forest,nitrogen_dioxide_lag_3h,NO2 lag 3h,0.017414726788819515,mean_abs_shap,97
+target_aqi_48h,random_forest,pm2_5,PM2.5,0.0173974656278802,mean_abs_shap,98
+target_aqi_48h,random_forest,sulphur_dioxide_lag_24h,SO2 lag 24h,0.01721693453113799,mean_abs_shap,99
+target_aqi_48h,random_forest,cloud_cover_lag_1h,Cloud cover lag 1h,0.01697320684997418,mean_abs_shap,100
+target_aqi_48h,random_forest,sulphur_dioxide_lag_72h,SO2 lag 72h,0.016947939725043118,mean_abs_shap,101
+target_aqi_48h,random_forest,pressure_msl_lag_72h,Pressure lag 72h,0.01636273358111047,mean_abs_shap,102
+target_aqi_48h,random_forest,pressure_msl_lag_24h,Pressure lag 24h,0.015954215356394016,mean_abs_shap,103
+target_aqi_48h,random_forest,relative_humidity_2m_lag_24h,Humidity lag 24h,0.01591929542369873,mean_abs_shap,104
+target_aqi_48h,random_forest,pm10_rolling_std_12h,PM10 rolling std 12h,0.015627261951502568,mean_abs_shap,105
+target_aqi_48h,random_forest,ozone_lag_12h,ozone lag 12h,0.015350798511626868,mean_abs_shap,106
+target_aqi_48h,random_forest,pressure_msl_lag_12h,Pressure lag 12h,0.014960545936928589,mean_abs_shap,107
+target_aqi_48h,random_forest,pm2_5_lag_48h,PM2.5 lag 48h,0.014821475851235477,mean_abs_shap,108
+target_aqi_48h,random_forest,wind_speed_10m_lag_3h,Wind speed lag 3h,0.014726392422056008,mean_abs_shap,109
+target_aqi_48h,random_forest,pm2_5_rolling_mean_3h,PM2.5 rolling mean 3h,0.014243028083465005,mean_abs_shap,110
+target_aqi_48h,random_forest,pressure_msl,Pressure,0.014093559822068818,mean_abs_shap,111
+target_aqi_48h,random_forest,wind_direction_10m_lag_48h,Wind direction lag 48h,0.013493728788673108,mean_abs_shap,112
+target_aqi_48h,random_forest,sulphur_dioxide_lag_6h,SO2 lag 6h,0.013185462230949484,mean_abs_shap,113
+target_aqi_48h,random_forest,pm10_lag_1h,PM10 lag 1h,0.012999064064273785,mean_abs_shap,114
+target_aqi_48h,random_forest,pm10_lag_3h,PM10 lag 3h,0.012827110706043351,mean_abs_shap,115
+target_aqi_48h,random_forest,sulphur_dioxide_lag_12h,SO2 lag 12h,0.012493596266266753,mean_abs_shap,116
+target_aqi_48h,random_forest,wind_speed_10m_lag_48h,Wind speed lag 48h,0.012218540800240147,mean_abs_shap,117
+target_aqi_48h,random_forest,pm10,PM10,0.012189110179055144,mean_abs_shap,118
+target_aqi_48h,random_forest,ozone_lag_24h,ozone lag 24h,0.011890687453642251,mean_abs_shap,119
+target_aqi_48h,random_forest,wind_speed_10m_lag_6h,Wind speed lag 6h,0.011808347722606853,mean_abs_shap,120
+target_aqi_48h,random_forest,carbon_monoxide_lag_3h,CO lag 3h,0.011727728758175038,mean_abs_shap,121
+target_aqi_48h,random_forest,pm2_5_lag_72h,PM2.5 lag 72h,0.01157430876216956,mean_abs_shap,122
+target_aqi_48h,random_forest,relative_humidity_2m,Humidity,0.01155798975944462,mean_abs_shap,123
+target_aqi_48h,random_forest,pm2_5_lag_3h,PM2.5 lag 3h,0.011391058393104803,mean_abs_shap,124
+target_aqi_48h,random_forest,temperature_2m_rolling_std_3h,Temperature rolling std 3h,0.010906856359665026,mean_abs_shap,125
+target_aqi_48h,random_forest,temperature_2m_rolling_mean_12h,Temperature rolling mean 12h,0.010811290213021144,mean_abs_shap,126
+target_aqi_48h,random_forest,pm10_lag_12h,PM10 lag 12h,0.010706203280690938,mean_abs_shap,127
+target_aqi_48h,random_forest,sulphur_dioxide_lag_3h,SO2 lag 3h,0.010347439072810972,mean_abs_shap,128
+target_aqi_48h,random_forest,relative_humidity_2m_lag_48h,Humidity lag 48h,0.010289419316055124,mean_abs_shap,129
+target_aqi_48h,random_forest,pm2_5_lag_1h,PM2.5 lag 1h,0.009958203381113638,mean_abs_shap,130
+target_aqi_48h,random_forest,cloud_cover_lag_24h,Cloud cover lag 24h,0.009881908413958963,mean_abs_shap,131
+target_aqi_48h,random_forest,pm10_lag_6h,PM10 lag 6h,0.00926011812983403,mean_abs_shap,132
+target_aqi_48h,random_forest,carbon_monoxide_lag_48h,CO lag 48h,0.009185551492983541,mean_abs_shap,133
+target_aqi_48h,random_forest,temperature_2m,Temperature,0.009135143308260013,mean_abs_shap,134
+target_aqi_48h,random_forest,temperature_2m_lag_72h,Temperature lag 72h,0.009114837526588853,mean_abs_shap,135
+target_aqi_48h,random_forest,wind_speed_10m_lag_12h,Wind speed lag 12h,0.008943897779262846,mean_abs_shap,136
+target_aqi_48h,random_forest,cloud_cover_lag_12h,Cloud cover lag 12h,0.008933052786051252,mean_abs_shap,137
+target_aqi_48h,random_forest,pm2_5_lag_6h,PM2.5 lag 6h,0.0086207370942842,mean_abs_shap,138
+target_aqi_48h,random_forest,ozone_lag_48h,ozone lag 48h,0.00845094670976718,mean_abs_shap,139
+target_aqi_48h,random_forest,nitrogen_dioxide,NO2,0.008234746946294575,mean_abs_shap,140
+target_aqi_48h,random_forest,pm10_rolling_std_6h,PM10 rolling std 6h,0.008110426993450371,mean_abs_shap,141
+target_aqi_48h,random_forest,pm2_5_rolling_std_6h,PM2.5 rolling std 6h,0.008075148197568122,mean_abs_shap,142
+target_aqi_48h,random_forest,nitrogen_dioxide_lag_24h,NO2 lag 24h,0.008022681476017764,mean_abs_shap,143
+target_aqi_48h,random_forest,wind_speed_10m_rolling_std_6h,Wind speed rolling std 6h,0.007850503176518886,mean_abs_shap,144
+target_aqi_48h,random_forest,ozone_lag_3h,ozone lag 3h,0.007772853006673772,mean_abs_shap,145
+target_aqi_48h,random_forest,us_aqi_rolling_std_3h,US AQI rolling std 3h,0.007617908996244481,mean_abs_shap,146
+target_aqi_48h,random_forest,wind_speed_10m_lag_1h,Wind speed lag 1h,0.007449844984305313,mean_abs_shap,147
+target_aqi_48h,random_forest,wind_speed_10m_rolling_std_3h,Wind speed rolling std 3h,0.006912064402415444,mean_abs_shap,148
+target_aqi_48h,random_forest,wind_speed_10m_lag_24h,Wind speed lag 24h,0.006823530020297692,mean_abs_shap,149
+target_aqi_48h,random_forest,ozone,ozone,0.006586255676404341,mean_abs_shap,150
+target_aqi_48h,random_forest,pm2_5_rolling_std_3h,PM2.5 rolling std 3h,0.006400424927684351,mean_abs_shap,151
+target_aqi_48h,random_forest,nitrogen_dioxide_lag_12h,NO2 lag 12h,0.0062646064376631625,mean_abs_shap,152
+target_aqi_48h,random_forest,pm2_5_change_1h,PM2.5 change 1h,0.006165032140616428,mean_abs_shap,153
+target_aqi_48h,random_forest,wind_speed_10m,Wind speed,0.006090239369270869,mean_abs_shap,154
+target_aqi_48h,random_forest,temperature_2m_lag_48h,Temperature lag 48h,0.006081570712959018,mean_abs_shap,155
+target_aqi_48h,random_forest,wind_direction_10m_lag_1h,Wind direction lag 1h,0.00602135860249814,mean_abs_shap,156
+target_aqi_48h,random_forest,ozone_lag_72h,ozone lag 72h,0.005988280101062038,mean_abs_shap,157
+target_aqi_48h,random_forest,carbon_monoxide_lag_6h,CO lag 6h,0.005951862786313574,mean_abs_shap,158
+target_aqi_48h,random_forest,temperature_2m_lag_3h,Temperature lag 3h,0.005785031319943024,mean_abs_shap,159
+target_aqi_48h,random_forest,nitrogen_dioxide_lag_1h,NO2 lag 1h,0.005266218446515916,mean_abs_shap,160
+target_aqi_48h,random_forest,pm10_rolling_std_3h,PM10 rolling std 3h,0.005188810906200216,mean_abs_shap,161
+target_aqi_48h,random_forest,temperature_2m_rolling_mean_3h,Temperature rolling mean 3h,0.0051587896438411345,mean_abs_shap,162
+target_aqi_48h,random_forest,temperature_2m_rolling_std_6h,Temperature rolling std 6h,0.004744195610998306,mean_abs_shap,163
+target_aqi_48h,random_forest,ozone_lag_1h,ozone lag 1h,0.004702120322524214,mean_abs_shap,164
+target_aqi_48h,random_forest,nitrogen_dioxide_lag_72h,NO2 lag 72h,0.004652804186383067,mean_abs_shap,165
+target_aqi_48h,random_forest,hour,hour,0.004580640925177268,mean_abs_shap,166
+target_aqi_48h,random_forest,carbon_monoxide_lag_72h,CO lag 72h,0.004359984199941327,mean_abs_shap,167
+target_aqi_48h,random_forest,temperature_2m_rolling_std_12h,Temperature rolling std 12h,0.004071991214309812,mean_abs_shap,168
+target_aqi_48h,random_forest,temperature_2m_lag_1h,Temperature lag 1h,0.0040608222686831855,mean_abs_shap,169
+target_aqi_48h,random_forest,carbon_monoxide,CO,0.003924851470963435,mean_abs_shap,170
+target_aqi_48h,random_forest,carbon_monoxide_lag_24h,CO lag 24h,0.003917160384966963,mean_abs_shap,171
+target_aqi_48h,random_forest,carbon_monoxide_lag_1h,CO lag 1h,0.003889898968702127,mean_abs_shap,172
+target_aqi_48h,random_forest,pm10_change_1h,PM10 change 1h,0.0037796849376909515,mean_abs_shap,173
+target_aqi_48h,random_forest,precipitation_lag_24h,precipitation lag 24h,0.0009385626509938641,mean_abs_shap,174
+target_aqi_48h,random_forest,precipitation_lag_6h,precipitation lag 6h,5.549746091493508e-05,mean_abs_shap,175
+target_aqi_48h,random_forest,precipitation_lag_3h,precipitation lag 3h,3.911774958656146e-05,mean_abs_shap,176
+target_aqi_48h,random_forest,precipitation_lag_12h,precipitation lag 12h,3.635051972945796e-05,mean_abs_shap,177
+target_aqi_48h,random_forest,precipitation,precipitation,2.4484776603448034e-05,mean_abs_shap,178
+target_aqi_48h,random_forest,precipitation_lag_1h,precipitation lag 1h,1.6527957356022114e-05,mean_abs_shap,179
+target_aqi_48h,random_forest,precipitation_lag_72h,precipitation lag 72h,1.5385852544615785e-05,mean_abs_shap,180
+target_aqi_48h,random_forest,precipitation_lag_48h,precipitation lag 48h,5.752086684915146e-06,mean_abs_shap,181
+target_aqi_48h,random_forest,latitude,latitude,0.0,mean_abs_shap,182
+target_aqi_48h,random_forest,longitude,longitude,0.0,mean_abs_shap,183
+target_aqi_72h,random_forest,day_of_month,Day of month,7.694097428044405,mean_abs_shap,1
+target_aqi_72h,random_forest,us_aqi_rolling_mean_72h,US AQI rolling mean 72h,3.9967336026432916,mean_abs_shap,2
+target_aqi_72h,random_forest,pm10_rolling_mean_72h,PM10 rolling mean 72h,1.2160472143361263,mean_abs_shap,3
+target_aqi_72h,random_forest,wind_speed_10m_rolling_std_48h,Wind speed rolling std 48h,0.8556781667158785,mean_abs_shap,4
+target_aqi_72h,random_forest,us_aqi_rolling_mean_48h,US AQI rolling mean 48h,0.6179312096168831,mean_abs_shap,5
+target_aqi_72h,random_forest,pm2_5_rolling_std_72h,PM2.5 rolling std 72h,0.6043518712987941,mean_abs_shap,6
+target_aqi_72h,random_forest,temperature_2m_rolling_mean_24h,Temperature rolling mean 24h,0.5225391576795686,mean_abs_shap,7
+target_aqi_72h,random_forest,pm2_5_rolling_mean_72h,PM2.5 rolling mean 72h,0.42996304520268525,mean_abs_shap,8
+target_aqi_72h,random_forest,us_aqi_lag_48h,US AQI lag 48h,0.4136565054176592,mean_abs_shap,9
+target_aqi_72h,random_forest,pm10_rolling_mean_24h,PM10 rolling mean 24h,0.3849416808127923,mean_abs_shap,10
+target_aqi_72h,random_forest,wind_speed_10m_rolling_std_24h,Wind speed rolling std 24h,0.3401799811101136,mean_abs_shap,11
+target_aqi_72h,random_forest,us_aqi_rolling_std_48h,US AQI rolling std 48h,0.3393598349948159,mean_abs_shap,12
+target_aqi_72h,random_forest,pm10_rolling_std_48h,PM10 rolling std 48h,0.3365571239431148,mean_abs_shap,13
+target_aqi_72h,random_forest,pm10_rolling_std_72h,PM10 rolling std 72h,0.33082856550047873,mean_abs_shap,14
+target_aqi_72h,random_forest,us_aqi_rolling_std_24h,US AQI rolling std 24h,0.3306557367835035,mean_abs_shap,15
+target_aqi_72h,random_forest,wind_speed_10m_rolling_mean_72h,Wind speed rolling mean 72h,0.3254449707650576,mean_abs_shap,16
+target_aqi_72h,random_forest,pressure_msl_lag_6h,Pressure lag 6h,0.32531330532426966,mean_abs_shap,17
+target_aqi_72h,random_forest,pressure_msl_lag_12h,Pressure lag 12h,0.3246433441029745,mean_abs_shap,18
+target_aqi_72h,random_forest,pm2_5_rolling_mean_48h,PM2.5 rolling mean 48h,0.28922050686284184,mean_abs_shap,19
+target_aqi_72h,random_forest,day_of_week,Day of week,0.2872733733354025,mean_abs_shap,20
+target_aqi_72h,random_forest,is_weekend,is weekend,0.27531761322620363,mean_abs_shap,21
+target_aqi_72h,random_forest,pressure_msl_lag_3h,Pressure lag 3h,0.2659423723834108,mean_abs_shap,22
+target_aqi_72h,random_forest,pm10_rolling_mean_48h,PM10 rolling mean 48h,0.26248715511786946,mean_abs_shap,23
+target_aqi_72h,random_forest,pressure_msl_lag_1h,Pressure lag 1h,0.25385086085853825,mean_abs_shap,24
+target_aqi_72h,random_forest,pressure_msl,Pressure,0.20961442801743457,mean_abs_shap,25
+target_aqi_72h,random_forest,temperature_2m_rolling_mean_72h,Temperature rolling mean 72h,0.20877763329111612,mean_abs_shap,26
+target_aqi_72h,random_forest,wind_speed_10m_rolling_mean_48h,Wind speed rolling mean 48h,0.18508697361806156,mean_abs_shap,27
+target_aqi_72h,random_forest,us_aqi_rolling_mean_24h,US AQI rolling mean 24h,0.16919065791838206,mean_abs_shap,28
+target_aqi_72h,random_forest,temperature_2m_rolling_mean_48h,Temperature rolling mean 48h,0.16436501387928265,mean_abs_shap,29
+target_aqi_72h,random_forest,us_aqi_lag_24h,US AQI lag 24h,0.1378680954809928,mean_abs_shap,30
+target_aqi_72h,random_forest,pm10_rolling_std_24h,PM10 rolling std 24h,0.12916393064627796,mean_abs_shap,31
+target_aqi_72h,random_forest,pm2_5_rolling_mean_12h,PM2.5 rolling mean 12h,0.11455649472625072,mean_abs_shap,32
+target_aqi_72h,random_forest,us_aqi,US AQI,0.10918465294476473,mean_abs_shap,33
+target_aqi_72h,random_forest,temperature_2m_lag_6h,Temperature lag 6h,0.10507143838836315,mean_abs_shap,34
+target_aqi_72h,random_forest,us_aqi_lag_72h,US AQI lag 72h,0.10239498540671339,mean_abs_shap,35
+target_aqi_72h,random_forest,wind_speed_10m_rolling_mean_24h,Wind speed rolling mean 24h,0.0955977524696937,mean_abs_shap,36
+target_aqi_72h,random_forest,wind_speed_10m_rolling_std_72h,Wind speed rolling std 72h,0.09325823194634726,mean_abs_shap,37
+target_aqi_72h,random_forest,us_aqi_rolling_mean_12h,US AQI rolling mean 12h,0.09208512759221124,mean_abs_shap,38
+target_aqi_72h,random_forest,sulphur_dioxide_lag_6h,SO2 lag 6h,0.08828963021941165,mean_abs_shap,39
+target_aqi_72h,random_forest,temperature_2m_rolling_std_24h,Temperature rolling std 24h,0.07615375460695448,mean_abs_shap,40
+target_aqi_72h,random_forest,pm2_5_rolling_std_24h,PM2.5 rolling std 24h,0.07151951165926869,mean_abs_shap,41
+target_aqi_72h,random_forest,pm2_5_rolling_mean_24h,PM2.5 rolling mean 24h,0.07148097181788132,mean_abs_shap,42
+target_aqi_72h,random_forest,pm2_5_rolling_std_48h,PM2.5 rolling std 48h,0.06927712004007215,mean_abs_shap,43
+target_aqi_72h,random_forest,temperature_2m_rolling_std_72h,Temperature rolling std 72h,0.06676823727689363,mean_abs_shap,44
+target_aqi_72h,random_forest,us_aqi_lag_1h,US AQI lag 1h,0.05880376916579495,mean_abs_shap,45
+target_aqi_72h,random_forest,pm2_5_rolling_mean_6h,PM2.5 rolling mean 6h,0.05765028269582744,mean_abs_shap,46
+target_aqi_72h,random_forest,us_aqi_rolling_std_72h,US AQI rolling std 72h,0.056455393459053704,mean_abs_shap,47
+target_aqi_72h,random_forest,temperature_2m_lag_12h,Temperature lag 12h,0.05355867462144168,mean_abs_shap,48
+target_aqi_72h,random_forest,pm10_rolling_mean_12h,PM10 rolling mean 12h,0.0493049769291256,mean_abs_shap,49
+target_aqi_72h,random_forest,aqi_change_24h,AQI change 24h,0.04882225156962572,mean_abs_shap,50
+target_aqi_72h,random_forest,pressure_msl_lag_72h,Pressure lag 72h,0.048031919395434906,mean_abs_shap,51
+target_aqi_72h,random_forest,pressure_msl_lag_24h,Pressure lag 24h,0.04767304800568457,mean_abs_shap,52
+target_aqi_72h,random_forest,ozone_lag_6h,ozone lag 6h,0.046344990931770545,mean_abs_shap,53
+target_aqi_72h,random_forest,cloud_cover_lag_12h,Cloud cover lag 12h,0.04494282938990687,mean_abs_shap,54
+target_aqi_72h,random_forest,wind_direction_10m_lag_12h,Wind direction lag 12h,0.044854705989888735,mean_abs_shap,55
+target_aqi_72h,random_forest,us_aqi_rolling_std_12h,US AQI rolling std 12h,0.044667780054541084,mean_abs_shap,56
+target_aqi_72h,random_forest,temperature_2m_rolling_std_48h,Temperature rolling std 48h,0.041374547405706764,mean_abs_shap,57
+target_aqi_72h,random_forest,relative_humidity_2m_lag_48h,Humidity lag 48h,0.03988153575141685,mean_abs_shap,58
+target_aqi_72h,random_forest,us_aqi_rolling_mean_6h,US AQI rolling mean 6h,0.03903669928610407,mean_abs_shap,59
+target_aqi_72h,random_forest,pm10_rolling_mean_6h,PM10 rolling mean 6h,0.03891274210792025,mean_abs_shap,60
+target_aqi_72h,random_forest,hour,hour,0.03867992422581014,mean_abs_shap,61
+target_aqi_72h,random_forest,us_aqi_lag_12h,US AQI lag 12h,0.03782572657996438,mean_abs_shap,62
+target_aqi_72h,random_forest,sulphur_dioxide_lag_24h,SO2 lag 24h,0.037042190721080545,mean_abs_shap,63
+target_aqi_72h,random_forest,pm10_rolling_std_12h,PM10 rolling std 12h,0.03429088228005791,mean_abs_shap,64
+target_aqi_72h,random_forest,pm2_5_rolling_std_12h,PM2.5 rolling std 12h,0.03252198122309937,mean_abs_shap,65
+target_aqi_72h,random_forest,us_aqi_rolling_std_6h,US AQI rolling std 6h,0.03190737350593401,mean_abs_shap,66
+target_aqi_72h,random_forest,pm10_rolling_mean_3h,PM10 rolling mean 3h,0.030532219250684983,mean_abs_shap,67
+target_aqi_72h,random_forest,wind_speed_10m_rolling_mean_12h,Wind speed rolling mean 12h,0.02897770697044755,mean_abs_shap,68
+target_aqi_72h,random_forest,relative_humidity_2m_lag_72h,Humidity lag 72h,0.028087871507257597,mean_abs_shap,69
+target_aqi_72h,random_forest,relative_humidity_2m_lag_3h,Humidity lag 3h,0.028010172862226956,mean_abs_shap,70
+target_aqi_72h,random_forest,us_aqi_rolling_mean_3h,US AQI rolling mean 3h,0.027919822198404623,mean_abs_shap,71
+target_aqi_72h,random_forest,temperature_2m,Temperature,0.026377934866127252,mean_abs_shap,72
+target_aqi_72h,random_forest,pm2_5_lag_72h,PM2.5 lag 72h,0.02600912703409314,mean_abs_shap,73
+target_aqi_72h,random_forest,relative_humidity_2m_lag_12h,Humidity lag 12h,0.02550047277339284,mean_abs_shap,74
+target_aqi_72h,random_forest,pm2_5,PM2.5,0.024612938574239508,mean_abs_shap,75
+target_aqi_72h,random_forest,nitrogen_dioxide_lag_6h,NO2 lag 6h,0.02298236623353345,mean_abs_shap,76
+target_aqi_72h,random_forest,pm10_lag_24h,PM10 lag 24h,0.022329139513297985,mean_abs_shap,77
+target_aqi_72h,random_forest,pm10,PM10,0.020550944690389025,mean_abs_shap,78
+target_aqi_72h,random_forest,pm2_5_rolling_mean_3h,PM2.5 rolling mean 3h,0.020503437204636262,mean_abs_shap,79
+target_aqi_72h,random_forest,wind_speed_10m_lag_24h,Wind speed lag 24h,0.02022899041906953,mean_abs_shap,80
+target_aqi_72h,random_forest,pm10_lag_6h,PM10 lag 6h,0.02005141646332094,mean_abs_shap,81
+target_aqi_72h,random_forest,us_aqi_lag_6h,US AQI lag 6h,0.01945742497559664,mean_abs_shap,82
+target_aqi_72h,random_forest,sulphur_dioxide_lag_72h,SO2 lag 72h,0.01891705746806381,mean_abs_shap,83
+target_aqi_72h,random_forest,pm2_5_lag_3h,PM2.5 lag 3h,0.01847703997246736,mean_abs_shap,84
+target_aqi_72h,random_forest,cloud_cover_lag_72h,Cloud cover lag 72h,0.018296755552601515,mean_abs_shap,85
+target_aqi_72h,random_forest,wind_speed_10m_lag_3h,Wind speed lag 3h,0.018113450268048278,mean_abs_shap,86
+target_aqi_72h,random_forest,wind_speed_10m_rolling_mean_6h,Wind speed rolling mean 6h,0.016559879159548808,mean_abs_shap,87
+target_aqi_72h,random_forest,relative_humidity_2m_lag_24h,Humidity lag 24h,0.016477550649765887,mean_abs_shap,88
+target_aqi_72h,random_forest,aqi_change_1h,AQI change 1h,0.016324534712013186,mean_abs_shap,89
+target_aqi_72h,random_forest,ozone_lag_12h,ozone lag 12h,0.015797290928527743,mean_abs_shap,90
+target_aqi_72h,random_forest,us_aqi_lag_3h,US AQI lag 3h,0.01529323785230642,mean_abs_shap,91
+target_aqi_72h,random_forest,wind_direction_10m_lag_48h,Wind direction lag 48h,0.015243698594609837,mean_abs_shap,92
+target_aqi_72h,random_forest,pm10_lag_3h,PM10 lag 3h,0.015077999475869385,mean_abs_shap,93
+target_aqi_72h,random_forest,pm10_lag_1h,PM10 lag 1h,0.014978047783061096,mean_abs_shap,94
+target_aqi_72h,random_forest,cloud_cover_lag_3h,Cloud cover lag 3h,0.01494632640514559,mean_abs_shap,95
+target_aqi_72h,random_forest,pm10_lag_48h,PM10 lag 48h,0.014815526974990703,mean_abs_shap,96
+target_aqi_72h,random_forest,temperature_2m_lag_48h,Temperature lag 48h,0.014604777435113663,mean_abs_shap,97
+target_aqi_72h,random_forest,relative_humidity_2m_lag_6h,Humidity lag 6h,0.014490812664980007,mean_abs_shap,98
+target_aqi_72h,random_forest,sulphur_dioxide_lag_12h,SO2 lag 12h,0.014323303942426133,mean_abs_shap,99
+target_aqi_72h,random_forest,wind_direction_10m_lag_6h,Wind direction lag 6h,0.013389973347372257,mean_abs_shap,100
+target_aqi_72h,random_forest,pm10_lag_12h,PM10 lag 12h,0.013385838823595606,mean_abs_shap,101
+target_aqi_72h,random_forest,ozone_lag_3h,ozone lag 3h,0.013125188205444433,mean_abs_shap,102
+target_aqi_72h,random_forest,sulphur_dioxide,SO2,0.0128683745912616,mean_abs_shap,103
+target_aqi_72h,random_forest,wind_direction_10m_lag_72h,Wind direction lag 72h,0.012710438972388374,mean_abs_shap,104
+target_aqi_72h,random_forest,wind_direction_10m_lag_3h,Wind direction lag 3h,0.012195351974435775,mean_abs_shap,105
+target_aqi_72h,random_forest,sulphur_dioxide_lag_1h,SO2 lag 1h,0.012101499392673165,mean_abs_shap,106
+target_aqi_72h,random_forest,temperature_2m_lag_1h,Temperature lag 1h,0.01210106209241797,mean_abs_shap,107
+target_aqi_72h,random_forest,temperature_2m_rolling_mean_6h,Temperature rolling mean 6h,0.012091328926700716,mean_abs_shap,108
+target_aqi_72h,random_forest,carbon_monoxide_lag_12h,CO lag 12h,0.012063484429508733,mean_abs_shap,109
+target_aqi_72h,random_forest,cloud_cover_lag_6h,Cloud cover lag 6h,0.011986525081541015,mean_abs_shap,110
+target_aqi_72h,random_forest,carbon_monoxide_lag_6h,CO lag 6h,0.01157885048824808,mean_abs_shap,111
+target_aqi_72h,random_forest,wind_speed_10m_rolling_mean_3h,Wind speed rolling mean 3h,0.011339336517355431,mean_abs_shap,112
+target_aqi_72h,random_forest,nitrogen_dioxide_lag_12h,NO2 lag 12h,0.01120180634585759,mean_abs_shap,113
+target_aqi_72h,random_forest,pm10_rolling_std_3h,PM10 rolling std 3h,0.01103109454361613,mean_abs_shap,114
+target_aqi_72h,random_forest,temperature_2m_rolling_mean_12h,Temperature rolling mean 12h,0.010964549827020215,mean_abs_shap,115
+target_aqi_72h,random_forest,ozone_lag_72h,ozone lag 72h,0.010930012735363178,mean_abs_shap,116
+target_aqi_72h,random_forest,pm2_5_lag_1h,PM2.5 lag 1h,0.010694195806261183,mean_abs_shap,117
+target_aqi_72h,random_forest,pm10_lag_72h,PM10 lag 72h,0.010680879622775674,mean_abs_shap,118
+target_aqi_72h,random_forest,sulphur_dioxide_lag_3h,SO2 lag 3h,0.010474437000340743,mean_abs_shap,119
+target_aqi_72h,random_forest,sulphur_dioxide_lag_48h,SO2 lag 48h,0.010345532540543203,mean_abs_shap,120
+target_aqi_72h,random_forest,us_aqi_rolling_std_3h,US AQI rolling std 3h,0.009673091438191086,mean_abs_shap,121
+target_aqi_72h,random_forest,wind_speed_10m_lag_48h,Wind speed lag 48h,0.009592608106633769,mean_abs_shap,122
+target_aqi_72h,random_forest,wind_direction_10m_lag_1h,Wind direction lag 1h,0.009568833556471467,mean_abs_shap,123
+target_aqi_72h,random_forest,pressure_msl_lag_48h,Pressure lag 48h,0.009448113803355232,mean_abs_shap,124
+target_aqi_72h,random_forest,wind_speed_10m,Wind speed,0.009360978990493938,mean_abs_shap,125
+target_aqi_72h,random_forest,wind_speed_10m_lag_72h,Wind speed lag 72h,0.009228274630444861,mean_abs_shap,126
+target_aqi_72h,random_forest,wind_direction_10m_lag_24h,Wind direction lag 24h,0.009024531289387993,mean_abs_shap,127
+target_aqi_72h,random_forest,pm2_5_rolling_std_6h,PM2.5 rolling std 6h,0.008965086404859521,mean_abs_shap,128
+target_aqi_72h,random_forest,wind_speed_10m_rolling_std_12h,Wind speed rolling std 12h,0.008945642623229218,mean_abs_shap,129
+target_aqi_72h,random_forest,pm2_5_lag_48h,PM2.5 lag 48h,0.00889348639011202,mean_abs_shap,130
+target_aqi_72h,random_forest,cloud_cover_lag_48h,Cloud cover lag 48h,0.008882786734579024,mean_abs_shap,131
+target_aqi_72h,random_forest,nitrogen_dioxide_lag_3h,NO2 lag 3h,0.0084277864963494,mean_abs_shap,132
+target_aqi_72h,random_forest,cloud_cover,Cloud cover,0.00840189697830624,mean_abs_shap,133
+target_aqi_72h,random_forest,pm2_5_lag_12h,PM2.5 lag 12h,0.008009270074995556,mean_abs_shap,134
+target_aqi_72h,random_forest,wind_direction_10m,Wind direction,0.008000037298714935,mean_abs_shap,135
+target_aqi_72h,random_forest,carbon_monoxide,CO,0.007966313375504172,mean_abs_shap,136
+target_aqi_72h,random_forest,temperature_2m_rolling_mean_3h,Temperature rolling mean 3h,0.007905053673984374,mean_abs_shap,137
+target_aqi_72h,random_forest,month,month,0.00788733666503514,mean_abs_shap,138
+target_aqi_72h,random_forest,temperature_2m_lag_24h,Temperature lag 24h,0.007558709163472924,mean_abs_shap,139
+target_aqi_72h,random_forest,ozone_lag_24h,ozone lag 24h,0.007476886562756822,mean_abs_shap,140
+target_aqi_72h,random_forest,temperature_2m_lag_72h,Temperature lag 72h,0.007475262400010931,mean_abs_shap,141
+target_aqi_72h,random_forest,ozone_lag_48h,ozone lag 48h,0.0073981892903006285,mean_abs_shap,142
+target_aqi_72h,random_forest,pm2_5_lag_24h,PM2.5 lag 24h,0.007245238198514377,mean_abs_shap,143
+target_aqi_72h,random_forest,pm2_5_lag_6h,PM2.5 lag 6h,0.007221795095687016,mean_abs_shap,144
+target_aqi_72h,random_forest,ozone_lag_1h,ozone lag 1h,0.007151854553184211,mean_abs_shap,145
+target_aqi_72h,random_forest,temperature_2m_lag_3h,Temperature lag 3h,0.007035505393444627,mean_abs_shap,146
+target_aqi_72h,random_forest,ozone,ozone,0.007032802459074343,mean_abs_shap,147
+target_aqi_72h,random_forest,nitrogen_dioxide_lag_48h,NO2 lag 48h,0.0069359933154660896,mean_abs_shap,148
+target_aqi_72h,random_forest,temperature_2m_rolling_std_12h,Temperature rolling std 12h,0.00692761444476228,mean_abs_shap,149
+target_aqi_72h,random_forest,cloud_cover_lag_1h,Cloud cover lag 1h,0.006832196900820124,mean_abs_shap,150
+target_aqi_72h,random_forest,carbon_monoxide_lag_72h,CO lag 72h,0.006555665807242191,mean_abs_shap,151
+target_aqi_72h,random_forest,wind_speed_10m_lag_12h,Wind speed lag 12h,0.006397398866637902,mean_abs_shap,152
+target_aqi_72h,random_forest,wind_speed_10m_rolling_std_6h,Wind speed rolling std 6h,0.00632224916459432,mean_abs_shap,153
+target_aqi_72h,random_forest,pm2_5_rolling_std_3h,PM2.5 rolling std 3h,0.006067459084498799,mean_abs_shap,154
+target_aqi_72h,random_forest,carbon_monoxide_lag_48h,CO lag 48h,0.00591647574964591,mean_abs_shap,155
+target_aqi_72h,random_forest,relative_humidity_2m,Humidity,0.005857105270130452,mean_abs_shap,156
+target_aqi_72h,random_forest,pm10_rolling_std_6h,PM10 rolling std 6h,0.005838663010981047,mean_abs_shap,157
+target_aqi_72h,random_forest,carbon_monoxide_lag_1h,CO lag 1h,0.0057042011524482475,mean_abs_shap,158
+target_aqi_72h,random_forest,wind_speed_10m_lag_6h,Wind speed lag 6h,0.00556175894674309,mean_abs_shap,159
+target_aqi_72h,random_forest,pm10_change_1h,PM10 change 1h,0.005308678883922656,mean_abs_shap,160
+target_aqi_72h,random_forest,pm2_5_change_1h,PM2.5 change 1h,0.004958206117140835,mean_abs_shap,161
+target_aqi_72h,random_forest,nitrogen_dioxide_lag_1h,NO2 lag 1h,0.00473487298871728,mean_abs_shap,162
+target_aqi_72h,random_forest,carbon_monoxide_lag_3h,CO lag 3h,0.004603938741264674,mean_abs_shap,163
+target_aqi_72h,random_forest,nitrogen_dioxide,NO2,0.004501299689474564,mean_abs_shap,164
+target_aqi_72h,random_forest,nitrogen_dioxide_lag_24h,NO2 lag 24h,0.004478235684231292,mean_abs_shap,165
+target_aqi_72h,random_forest,carbon_monoxide_lag_24h,CO lag 24h,0.0042870925264375396,mean_abs_shap,166
+target_aqi_72h,random_forest,relative_humidity_2m_lag_1h,Humidity lag 1h,0.004176423800658089,mean_abs_shap,167
+target_aqi_72h,random_forest,wind_speed_10m_lag_1h,Wind speed lag 1h,0.004148962538718147,mean_abs_shap,168
+target_aqi_72h,random_forest,cloud_cover_lag_24h,Cloud cover lag 24h,0.004065381599916689,mean_abs_shap,169
+target_aqi_72h,random_forest,nitrogen_dioxide_lag_72h,NO2 lag 72h,0.003761534383708684,mean_abs_shap,170
+target_aqi_72h,random_forest,temperature_2m_rolling_std_6h,Temperature rolling std 6h,0.00334890733211101,mean_abs_shap,171
+target_aqi_72h,random_forest,temperature_2m_rolling_std_3h,Temperature rolling std 3h,0.0028966566122486334,mean_abs_shap,172
+target_aqi_72h,random_forest,wind_speed_10m_rolling_std_3h,Wind speed rolling std 3h,0.00246773427306056,mean_abs_shap,173
+target_aqi_72h,random_forest,precipitation_lag_6h,precipitation lag 6h,0.00014999271910504116,mean_abs_shap,174
+target_aqi_72h,random_forest,precipitation_lag_24h,precipitation lag 24h,8.330460323607795e-05,mean_abs_shap,175
+target_aqi_72h,random_forest,precipitation_lag_1h,precipitation lag 1h,3.455238949048315e-05,mean_abs_shap,176
+target_aqi_72h,random_forest,precipitation_lag_12h,precipitation lag 12h,2.2930576556307175e-05,mean_abs_shap,177
+target_aqi_72h,random_forest,precipitation_lag_48h,precipitation lag 48h,5.98044635051108e-06,mean_abs_shap,178
+target_aqi_72h,random_forest,precipitation_lag_72h,precipitation lag 72h,4.308241099434861e-06,mean_abs_shap,179
+target_aqi_72h,random_forest,precipitation,precipitation,2.477778877278025e-06,mean_abs_shap,180
+target_aqi_72h,random_forest,latitude,latitude,0.0,mean_abs_shap,181
+target_aqi_72h,random_forest,longitude,longitude,0.0,mean_abs_shap,182
+target_aqi_72h,random_forest,precipitation_lag_3h,precipitation lag 3h,0.0,mean_abs_shap,183
